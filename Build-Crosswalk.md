@@ -1,7 +1,7 @@
 ### Get the code
 Crosswalk uses `gclient` to manage the code and dependencies. To get `gclient` tool, you should install [depot_tools](http://www.chromium.org/developers/how-tos/install-depot-tools).
 
-Create a `.gclient` file with following commands.
+Execute the following command to gclient auto-generate `.gclient` file.
 
     gclient config --name=src/xwalk ssh://git@github.com/otcshare/crosswalk.git@origin/master
 
