@@ -14,6 +14,7 @@ The Crosswalk project is aimed at producing a portable runtime for apps written 
 
 * [Try Crosswalk](wiki/Try-Crosswalk)
 * [Crosswalk Command Line Options](wiki/Crosswalk-Command-Line-Options)
+* [Experimental JS APIs](Experimental-APIs)
 
 
 If you any question on how to use Crosswalk you can ask on the mailing list : http://linux.intel.com/mailman/listinfo/cameo-help
