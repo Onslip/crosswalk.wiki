@@ -1,6 +1,6 @@
 Currently Brackets with Crosswalk works only on Linux. We'll need three separate parts:
 
-* Crosswalk. This is our application that runs web content. We'll build the 'master' branch.
+* Crosswalk. This is our application that runs web content.
 
 * Brackets. Repository with HTML/JS files that implement the Brackets editor. We are using cmarcelo/test branch, because we need some modifications that are not available upstream.
 
