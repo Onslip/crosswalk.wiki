@@ -19,9 +19,9 @@ At the same level of `.gclient` file, execute
 to fetch all codes.
 
 ### Build Instructions
-We recommend to use `ninja` as build tool. Please refer to [Ninja Build](http://code.google.com/p/chromium/wiki/NinjaBuild) to setup the environmen
+We recommend to use `ninja` as build tool. Please refer to [Ninja Build](http://code.google.com/p/chromium/wiki/NinjaBuild) to setup the environment.
 
-We use `gyp` to generate projects. To generate Crosswalk projects, go to `src` directory, execute
+We use `gyp` to generate Crosswalk projects, go to `src` directory, execute
 
     export GYP_GENERATORS='ninja'
     python xwalk/gyp_xwalk
