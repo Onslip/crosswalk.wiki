@@ -1,4 +1,4 @@
-### Build Environment
+### Environment
 Please setup the build environment:
  * [Setting up the environment for Windows](http://www.chromium.org/developers/how-tos/build-instructions-windows#TOC-Build-environment). 
  * [Setting up the environment for Linux](http://code.google.com/p/chromium/wiki/LinuxBuildInstructionsPrerequisites)
