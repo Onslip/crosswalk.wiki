@@ -26,8 +26,6 @@ We use `gyp` to generate Crosswalk projects, go to `src` directory, execute
     export GYP_GENERATORS='ninja'
     python xwalk/gyp_xwalk
 
-to generate the projects.
-
 To build the launcher, execute:
 
     ninja -C out/Release xwalk
