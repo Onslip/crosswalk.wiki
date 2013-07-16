@@ -13,6 +13,9 @@ A person who submits many patches but does not show good collaboration skills, c
 
 All reviewer nominations require the support of three reviewers. One reviewer nominates, two reviewers second. Reviewers should be known in the Crosswalk community as a whole.
 
+Reviewers for each part of the project are designated using the same method that the Chromium project uses, 
+[via OWNERS files](http://dev.chromium.org/developers/owners-files) scattered throughout the tree.
+
 ## Suspension and Revocation or Reviewer Status
 Crosswalk Reviewer status can be revoked by 2/3 vote of the reviewers, not including the person under consideration for revocation.
 
