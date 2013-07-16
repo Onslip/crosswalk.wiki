@@ -1,3 +1,8 @@
+### Build Environment
+Please setup the build environment:
+ * [Setting up the environment for Windows](http://www.chromium.org/developers/how-tos/build-instructions-windows#TOC-Build-environment). 
+ * [Setting up the environment for Linux](http://code.google.com/p/chromium/wiki/LinuxBuildInstructionsPrerequisites)
+
 ### Get the code
 Before start, ssh key needs to be configured correctly to fetch code from github. Refering [Github help](https://help.github.com/categories/56/articles).
 
@@ -13,14 +18,9 @@ At the same level of `.gclient` file, execute
 
 to fetch all codes.
 
-### Build Environment
-Please setup the build environment:
- * [Setting up the environment for Windows](http://www.chromium.org/developers/how-tos/build-instructions-windows#TOC-Build-environment). 
- * [Setting up the environment for Linux](http://code.google.com/p/chromium/wiki/LinuxBuildInstructionsPrerequisites)
-
-We recommend to use `ninja` as build tool. Please refer to [Ninja Build](http://code.google.com/p/chromium/wiki/NinjaBuild) to setup the environment.
-
 ### Build Instructions
+We recommend to use `ninja` as build tool.
+
 We use `gyp` to generate projects. To generate Crosswalk projects, go to `src` directory, execute
 
     export GYP_GENERATORS='ninja'
