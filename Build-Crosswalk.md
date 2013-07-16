@@ -1,5 +1,6 @@
 ### Get the code
 Before start, ssh key needs to be configured correctly to fetch code from github. Refering [Github help](https://help.github.com/categories/56/articles).
+
 Crosswalk uses `gclient` to manage the code and dependencies. To get `gclient` tool, you should install [depot_tools](http://www.chromium.org/developers/how-tos/install-depot-tools).
 
 Execute the following command to gclient auto-generate `.gclient` file.
