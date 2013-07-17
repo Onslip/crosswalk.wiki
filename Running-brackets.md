@@ -10,12 +10,6 @@ Currently Brackets with Crosswalk works only on Linux. We'll need three separate
 
 1. **[Follow the regular steps to build Crosswalk](Build-Crosswalk)**. The remaining instructions will assume that Crosswalk base directory is `~/dev/crosswalk`. That directory should contain an src subdirectory, and inside `src`, there's a `xwalk` directory.
 
-1. `cd ~/dev/crosswalk/src/`
-
-1. `python xwalk/gyp_xwalk`
-
-1. `ninja -C out/Release xwalk`
-
 1. At this point there must be a ~/dev/crosswalk/src/out/Release/xwalk executable
 
 1. `cd ~/dev`
