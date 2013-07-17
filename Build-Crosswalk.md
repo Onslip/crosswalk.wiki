@@ -2,6 +2,7 @@
 Please setup the build environment:
  * [Setting up the environment for Windows](http://www.chromium.org/developers/how-tos/build-instructions-windows#TOC-Build-environment). 
  * [Setting up the environment for Linux](http://code.google.com/p/chromium/wiki/LinuxBuildInstructionsPrerequisites)
+ * [Setting up the environment for Linux](http://code.google.com/p/chromium/wiki/AndroidBuildInstructions#Install_prerequisites)
 
 ### Get the code
 Before start, ssh key needs to be configured correctly to fetch code from github. Refering [Github help](https://help.github.com/categories/56/articles).
