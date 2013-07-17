@@ -1,4 +1,5 @@
-### What is it? - [Basics](http://code.google.com/p/google-breakpad/wiki/GettingStartedWithBreakpad) 
+### What is it?
+Breakpad is an utility that allows you to distribute an application to users with compiler-provided debugging information removed, record crashes in compact "minidump" files, send them back to your server, and produce C and C++ stack traces from these minidumps. More info can be found [here](http://code.google.com/p/google-breakpad/wiki/GettingStartedWithBreakpad). 
 
 ### Why do we care?
 Since Crosswalk is using Google's content layer from Chromium it uses Breakpad for crash reporting purposes. By default it reports the crash reports to Google servers which neither we nor Google would ideally want. We would like to customize it so that it,
