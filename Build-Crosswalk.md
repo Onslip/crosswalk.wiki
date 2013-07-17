@@ -19,6 +19,16 @@ At the same level of `.gclient` file, execute
 
 to fetch all codes.
 
+#### * Get the code for Android
+Enviroment variable XWALK_OS_ANDROID should be set before checking out the code.
+
+    export XWALK_OS_ANDROID=1
+
+Check out code for Android build, execute
+   
+    gclient config --name=src/xwalk ssh://git@github.com/otcshare/crosswalk.git@origin/master
+    gclient sync
+
 ### Build Instructions
 We recommend to use `ninja` as build tool. Please refer to [Ninja Build](http://code.google.com/p/chromium/wiki/NinjaBuild) to setup the environment.
 
@@ -35,3 +45,17 @@ To build the tests, execute:
 
     ninja -C out/Release xwalk_unittest
     ninja -C out/Release xwalk_browsertest
+
+#### * Build Instructions for Android
+Setup enviroment for Android build
+
+    . xwalk/build/android/envsetup.sh --target-arch=x86
+
+Generate Crosswalk projects, execute
+     
+     export GYP_GENERATORS='ninja'
+     xwalk_android_gyp  -Dandroid_full_debug=1
+
+To build content shell, execute:
+
+    ninja -C out/Release content_shell_apk
