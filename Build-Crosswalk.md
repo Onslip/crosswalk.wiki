@@ -54,7 +54,7 @@ Setup enviroment for Android build
 Generate Crosswalk projects, execute
      
      export GYP_GENERATORS='ninja'
-     xwalk_android_gyp  -Dandroid_full_debug=1
+     xwalk_android_gyp
 
 To build content shell, execute:
 
