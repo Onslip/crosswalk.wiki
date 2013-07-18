@@ -7,7 +7,7 @@ Crosswalk on Android can support PhoneGap applications, XDK and Tizen 3.0 Apps
 ## Architecture and Components
   Crosswalk Runtime  
  \------------------------------  
-   Crosswalk Abstraction Layer  
+   Crosswalk Runtime Core  
  \------------------------------  
    Content API  
  \------------------------------  
@@ -18,7 +18,7 @@ Crosswalk on Android can support PhoneGap applications, XDK and Tizen 3.0 Apps
   * Capability to support packaging PhoneGap applications and XDK applications
   * Apps, Life Cycle, SysApps, tools and others to make build Android apks
   * UI Controls, Windowing, and other integration with Android 
- * Crosswalk Abstraction Layer
+ * Crosswalk Runtime Core
   * A layer to hide details of Chromium Content API and provide an internal Java interface
   * Internal used by Runtime and provide page rendering
  * Content and Blink
