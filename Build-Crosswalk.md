@@ -37,7 +37,9 @@ We use `gyp` to generate Crosswalk projects, go to `src` directory, execute
     export GYP_GENERATORS='ninja'
     python xwalk/gyp_xwalk
 
-**NOTE**: We also enable [aura](http://www.chromium.org/developers/design-documents/aura) for Tizen 3.0 build, execute `python xwalk/gyp_xwalk -Duse_aura=1 -Duse_gconf=0 -Duse_xi2_mt=2` instead.
+**NOTE**: We also enable [aura](http://www.chromium.org/developers/design-documents/aura) for Tizen 3.0 build, instead execute:
+
+    python xwalk/gyp_xwalk -Duse_aura=1 -Duse_gconf=0 -Duse_xi2_mt=2
 
 To build the launcher, execute:
 
