@@ -12,7 +12,7 @@ A platform owner who provides a Crosswalk runtime can control runtime updates fo
 A developer with a suite of apps could decide to offer a specific version of a Crosswalk runtime to be shared among all the apps in the suite.
 
 ## How is the Crosswalk different than CEF or QtWebKit?
-Crosswalk is based on the same code as CEF - Chromium and Blink.  QtWebKit is based on the WebKit project.  Blink is a fork of WebKit.  
+Crosswalk is based on the same upstream code as CEF - Chromium and Blink.  QtWebKit is based on the WebKit project.  Blink is a fork of WebKit.  
 
 CEF and QtWebKit are intended to be used by a native-savvy programmer who makes a native call to one or the other of these native libraries, passing in HTML5/CSS/JS as code to be executed by CEF or QtWebKit.  On the other hand, the Crosswalk model interposes a packaging tool between the binary of the runtime and an application, written in HTML5/CSS/JS that could be run as-is on the Crosswalk runtime.  The tool creates a native application based on the combination of web code + Crosswalk.
 
