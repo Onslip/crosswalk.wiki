@@ -30,6 +30,6 @@ Currently Brackets with Crosswalk works only on Linux. We'll need three separate
 
 1. There should be a `~/dev/brackets-crosswalk/brackets.so` file after make runs.
 
-1. `./run-brackets.sh PATH_TO_XWALK_EXECUTABLE ~/dev/brackets` (you may need to install realpath package for it to work, at least on Ubuntu it's needed).
+1. `./run-brackets.sh PATH_TO_XWALK_EXECUTABLE ~/dev/brackets`
 
 Note that not all features are working at the moment. It should be possible to see dialogs (Open File, Open Folder, Save As, etc) with native look and feel. 
