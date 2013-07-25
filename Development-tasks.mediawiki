@@ -26,7 +26,7 @@ Aligned with the [[High-level-roadmap|roadmap]], we have identified a list of co
 * Prototype simple launcher (not exposing any APIs, bringing up webview with no UI-decorations based on
 *# Chromium's raw Content API and/or: [[Crosswalk-Prototype-Based-on-Content-API|The prototype]]
 *# CEF3 [[Crosswalk-Prototype-Based-on-CEF3|CEF3 prototype]]
-* Run a simple test page in it, not depending on any APIs (e.g. something from https://01.org/html5webapps/webapps)
+* Run a simple test page in it, not depending on any APIs, e.g. something from https://01.org/html5webapps/webapps.
 
 == Continuous Integration & Testing ==
 Using the prototype launcher as a starting point, set up buildbot & testing infrastructure that builds and runs unit tests on the stub launcher.
