@@ -3,7 +3,7 @@ No, because Crosswalk is based on W3C standards: HTML5, CSS and JavaScript.  Unl
  
 ## If my apps need W3C standards, why shouldn't I target a browser?
 
-Browsers do a great job of supporting W3C standards, but they are not allowed to support the APIs from the Systems Applications Working Group. This is because these APIs access platform features which, if known to a web site and combined with other data known to the browser, would allow violations of the consumer's privacy. Because Crosswalk applications have a different security model, where the consumer is able to choose which permissions an application is given, system application APIs **can** be supported.
+Browsers do a great job of supporting W3C standards, but they are not allowed to support the APIs from the Systems Applications Working Group. This is because these APIs access platform features which, if known to a web site and combined with other data known to the browser, would allow violations of the consumer's privacy. Because Crosswalk applications have a different security model, where the consumer is able to choose which permissions an application is given, system application APIs **can** be supported safely.
 
 ## How is Crosswalk different from other runtimes for HTML5?
 
