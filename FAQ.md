@@ -25,7 +25,7 @@ CEF and QtWebKit are sometimes thought of as &quot;bring-your-own&quot; replacem
 
 ## Why use Blink vs. the higher-level Chromium Embedded Framework as a basis for Crosswalk?
 
-CEF 1.0 has proven to be quite popular, but it is being [phased out](http://www.magpcss.org/ceforum/viewtopic.php?f=10&t=10647&sid=510426ccd8a9650f72ba416d7b51de06) in favor of the larger CEF3.0.  Since we want a consistent implementation in the Crosswalk project, we had to pick a level in the Chromium architecture that could accommodate both use cases.  By starting with Blink and building up, vs. starting with CEF 3.0 and removing pieces, we think we'll end up with a tighter, more consistent result.  
+CEF 1.0 has proven to be quite popular, but is being [phased out](http://www.magpcss.org/ceforum/viewtopic.php?f=10&t=10647&sid=510426ccd8a9650f72ba416d7b51de06) in favor of the larger CEF 3.0.  Since we want a consistent implementation in the Crosswalk project, we had to pick a level in the Chromium architecture that could accommodate both use cases.  By starting with Blink and building up, rather starting with CEF 3.0 and removing pieces, we think we'll end up with a tighter, more consistent result.  
 
 ## Isn't the Crosswalk Project just going to mean more fragmentation of the web?
 
