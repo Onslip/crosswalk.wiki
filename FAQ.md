@@ -9,7 +9,7 @@ Browsers do a great job of supporting W3C standards, but they are not allowed to
 
 The Crosswalk Project supports multiple operating systems (see [OS Support](OS-support-of-Crosswalk)). Support is planned for [SysApp](http://www.w3.org/2012/sysapps/) APIs. Extra support is included for applications aimed at mobile devices, e.g., orientation lock and viewport interaction. And you can extend Crosswalk with your own APIs.
 
-A platform owner who provides a Crosswalk runtime can control runtime updates for a suite of applications without having to embed the runtime in each one. A platform owner may include APIs that are unique to their platform's applications.
+A platform owner who provides a Crosswalk runtime can control runtime updates for a suite of applications without having to embed the runtime in each one. In addition, the platform owner may include APIs that are unique to their platform as part of the runtime.
 
 A developer with a suite of apps could decide to offer a specific version of a Crosswalk runtime, shared among all the apps in the suite.
 
