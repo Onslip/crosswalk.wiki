@@ -15,7 +15,7 @@ The Crosswalk project is aimed at producing a portable runtime for apps written 
 * [Try Crosswalk](wiki/Try-Crosswalk)
 * [Crosswalk Command Line Options](wiki/Crosswalk-Command-Line-Options)
 * [Chromium command line switches](http://peter.sh/experiments/chromium-command-line-switches/) (external link) could be useful for developers (e.g. ```--allow-file-access-from-files```)
-* [Experimental JS APIs](Experimental-APIs)
+* [Experimental JS APIs](wiki/Experimental-APIs)
 
 
 If you any question on how to use Crosswalk you can ask on the mailing list : http://linux.intel.com/mailman/listinfo/cameo-help
