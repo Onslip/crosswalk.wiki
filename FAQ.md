@@ -29,9 +29,9 @@ CEF 1.0 has proven to be quite popular, but it is being [phased out](http://www.
 
 ## Isn't the Crosswalk Project just going to mean more fragmentation of the web?
 
-No.
+No, because:
 
-* The Crosswalk Project isn't aimed at the web at all, it's aimed at applications that happen to be written in HTML5, CSS and JS.
+* The Crosswalk Project isn't aimed at the web at all: it's aimed at applications that happen to be written in HTML5, CSS and JS.
 * Applications using a Crosswalk runtime know about the environment they are built for.  Minor differences between runtime implementations (e.g. a sensor available on one platform but not on another) are easily accommodated by developers.
 * We don't intend to fork Blink, the underlying rendering engine for Chromium.
 * We are going to rebase regularly to new versions of Blink.
@@ -39,13 +39,13 @@ No.
 
 ## When will there be Crosswalk products?
 
-Anyone can take the code at any point and build a product. We're going to indicate relative stability at each milestone in the [roadmap](High-level-roadmap).  It's up to the community to offer commercial products.  So, don't ask us when/if any particular product will use what we're building.  Even if we know we can't say.
+Anyone can take the code at any point and build a product. We're going to indicate relative stability at each milestone in the [roadmap](High-level-roadmap).  It's up to the community to offer commercial products.  So, please don't ask us when/if any particular product will use what we're building.  Even if we know we can't say.
 
 ## When should I use Chrome's new packaged apps vs. a Crosswalk Runtime?
 
-With Chrome packaged apps, you get access to the Chrome app store and the capabilities Chrome offers.  With the Crosswalk project, you have different choices.
+With Chrome packaged apps, you get access to the Chrome app store and the capabilities Chrome offers.  With the Crosswalk project, you have different possibilities:
 
 * If you are building a platform, you can include a Crosswalk Application Runtime as a service for your own catalog of applications.
 * A developer can package an application with a Crosswalk Application runtime so that the app and runtime are never revised without developer permission.
 
-Of course, because Crosswalk is based on Blink and Chromium, a developer could publish a standard HTML5 app for both solutions.
+Of course, because Crosswalk is based on Blink and Chromium, a developer could publish a standard HTML5 app for both Crosswalk and Chrome.
