@@ -60,6 +60,6 @@ Generate Crosswalk projects, execute
      export GYP_GENERATORS='ninja'
      xwalk_android_gyp
 
-To build content shell, execute:
+To build xwalk shell, execute:
 
-    ninja -C out/Release content_shell_apk
+    ninja -C out/Release xwalk_core_shell_apk
