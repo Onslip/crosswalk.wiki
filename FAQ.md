@@ -5,9 +5,8 @@ No, because Crosswalk is based on W3C standards: HTML5, CSS and JavaScript.  Unl
 
 Browsers do a great job of supporting W3C standards, but they are not allowed to support the APIs from the Systems Applications Working Group. This is because these APIs access platform features which, if known to a web site and combined with other data known to the browser, would allow violations of the consumer's privacy. Because Crosswalk applications have a different security model, where the consumer is able to choose which permissions an application is given, system application APIs **can** be supported.
 
-In addition, browsers impose an extra level of indirection when launching an application: namely, launching the browser before a consumer can launch the application.  With a Crosswalk runtime, a consumer launches the application directly.
-
 ## How is Crosswalk different from other runtimes for HTML5?
+
 The Crosswalk Project supports multiple operating systems (see [OS Support](OS-support-of-Crosswalk)). Support is planned for [SysApp](http://www.w3.org/2012/sysapps/) APIs. Extra support is included for applications aimed at mobile devices, e.g., orientation lock and viewport interaction. And you can extend Crosswalk with your own APIs.
 
 A platform owner who provides a Crosswalk runtime can control runtime updates for a suite of applications without having to embed the runtime in each one. A platform owner may include APIs that are unique to their platform's applications.
