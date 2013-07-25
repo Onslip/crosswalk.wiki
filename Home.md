@@ -51,6 +51,7 @@ Extensions provide ways to make more APIs available for Crosswalk users, as well
 * [Extensions and Packaged Apps](wiki/Extensions-and-Packaged-Apps)
 * [Web API extension comparison](wiki/Web-API-Extension-Comparison)
 * [Running Brackets with Crosswalk](wiki/Running-Brackets)
+* [Running Tizen Device API with Crosswalk](wiki/Running-Tizen-Device-API)
 
 ## Other resources
 * [Android WebView](wiki/Android-WebView)
