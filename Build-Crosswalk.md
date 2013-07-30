@@ -11,7 +11,8 @@ Crosswalk uses `gclient` to manage the code and dependencies. To get `gclient` t
 
 Execute the following command to gclient auto-generate `.gclient` file.
 
-    gclient config --name=src/xwalk ssh://git@github.com/otcshare/crosswalk.git@origin/master
+    gclient config --name=src/xwalk \
+                   ssh://git@github.com/otcshare/crosswalk.git@origin/master
 
 At the same level of `.gclient` file, execute 
 
