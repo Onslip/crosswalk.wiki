@@ -20,7 +20,7 @@ At the same level of `.gclient` file, execute
 
 to fetch all codes.
 
-#### * Get the code for Android
+#### Get the code for Android
 Enviroment variable XWALK_OS_ANDROID should be set before checking out the code.
 
     export XWALK_OS_ANDROID=1
