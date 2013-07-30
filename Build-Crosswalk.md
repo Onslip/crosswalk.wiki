@@ -60,3 +60,40 @@ Generate Crosswalk projects, execute
 To build xwalk shell, execute:
 
     ninja -C out/Release xwalk_core_shell_apk
+
+#### Building an RPM package for Tizen
+Creating an RPM involves some additional work due to the way `gbs` works: it expects a single git repository with all files for it to run `git archive`. Crosswalk, on the other hand, contains several independent git and Subversion repositories in the same directory tree.
+
+First of all, you need to create a separate, flat directory tree with all the files used by the project.
+
+    export XWALK_PREFIX=/root/of/xwalk/tree
+    cd $XWALK_PREFIX
+    
+    gclient recurse --no-progress -j 1 \
+                    --gclientfile .gclient \
+                    $PWD/src/xwalk/packaging/generate-flat-tree.sh
+    gclient recurse --no-progress -j 1 \
+                    --gclientfile .gclient-xwalk \
+                    $PWD/src/xwalk/packaging/generate-flat-tree.sh
+
+`XWALK_PREFIX` should point to the directory that **contains** the `src/` directory. The calls to `gclient recurse` create a tarball called `flat-xwalk-tree.tar` in your top-level `$XWALK_PREFIX` directory.
+
+After that, you should create a new git repository using the contents of the generated tarball.
+
+    mkdir tizen-package-root
+    cd tizen-package-root
+    
+    tar -xf $XWALK_PREFIX/flat-xwalk-tree.tar
+    cp -R $XWALK_PREFIX/src/xwalk/packaging .
+    
+    git init
+    git add .
+    git commit
+
+What the commands above do are create a new git tree containing all the source files used by Crosswalk, put the `packaging/` directory in it and commit.
+
+After that, `gbs` can be run as usual:
+
+    gbs -A i586 build
+
+By default, the generated RPM files should be in `~/GBS-ROOT/local/repos/<repository name>/i586/RPMS`.
