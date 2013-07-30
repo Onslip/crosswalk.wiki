@@ -1,5 +1,5 @@
 ### Environment
-Please setup the build environment:
+Please setup the build environment by following the instructions in Chromium's wiki:
  * [Setting up the environment for Windows](http://www.chromium.org/developers/how-tos/build-instructions-windows#TOC-Build-environment). 
  * [Setting up the environment for Linux](http://code.google.com/p/chromium/wiki/LinuxBuildInstructionsPrerequisites).
  * [Setting up the environment for Android](http://code.google.com/p/chromium/wiki/AndroidBuildInstructions#Install_prerequisites).
