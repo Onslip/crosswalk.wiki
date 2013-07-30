@@ -1,13 +1,18 @@
 ### Environment
 Please setup the build environment by following the instructions in Chromium's wiki:
- * [Setting up the environment for Windows](http://www.chromium.org/developers/how-tos/build-instructions-windows#TOC-Build-environment). 
+ * [Setting up the environment for Windows](http://www.chromium.org/developers/how-tos/build-instructions-windows#TOC-Build-environment).
  * [Setting up the environment for Linux](http://code.google.com/p/chromium/wiki/LinuxBuildInstructionsPrerequisites).
  * [Setting up the environment for Android](http://code.google.com/p/chromium/wiki/AndroidBuildInstructions#Install_prerequisites).
 
 Additionally, make sure you have properly transferred your public SSH key(s) to GitHub. See this [help page](https://help.github.com/categories/56/articles) for more information.
 
 ### Get the code
+#### Before starting: Android
+If you are building Crosswalk for Android, you should first set the `XWALK_OS_ANDROID` environment variable:
 
+    export XWALK_OS_ANDROID=1
+
+#### Run `gclient`
 Crosswalk uses `gclient` to manage the code and dependencies. To get `gclient` tool, you should install [depot_tools](http://www.chromium.org/developers/how-tos/install-depot-tools).
 
 Execute the following command to gclient auto-generate `.gclient` file.
@@ -15,22 +20,11 @@ Execute the following command to gclient auto-generate `.gclient` file.
     gclient config --name=src/xwalk \
                    ssh://git@github.com/otcshare/crosswalk.git@origin/master
 
-At the same level of `.gclient` file, execute 
+At the same level of `.gclient` file, execute
 
     gclient sync
 
 to fetch all codes.
-
-#### Get the code for Android
-Enviroment variable XWALK_OS_ANDROID should be set before checking out the code.
-
-    export XWALK_OS_ANDROID=1
-
-Check out code for Android build, execute
-   
-    gclient config --name=src/xwalk \
-                   ssh://git@github.com/otcshare/crosswalk.git@origin/master
-    gclient sync
 
 ### Build Instructions
 We recommend to use `ninja` as build tool. Please refer to [Ninja Build](http://code.google.com/p/chromium/wiki/NinjaBuild) to setup the environment.
@@ -59,7 +53,7 @@ Setup enviroment for Android build
     . xwalk/build/android/envsetup.sh --target-arch=x86
 
 Generate Crosswalk projects, execute
-     
+
      export GYP_GENERATORS='ninja'
      xwalk_android_gyp
 
