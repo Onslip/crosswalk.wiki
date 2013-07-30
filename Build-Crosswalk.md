@@ -27,7 +27,8 @@ Enviroment variable XWALK_OS_ANDROID should be set before checking out the code.
 
 Check out code for Android build, execute
    
-    gclient config --name=src/xwalk ssh://git@github.com/otcshare/crosswalk.git@origin/master
+    gclient config --name=src/xwalk \
+                   ssh://git@github.com/otcshare/crosswalk.git@origin/master
     gclient sync
 
 ### Build Instructions
