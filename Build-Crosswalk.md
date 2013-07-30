@@ -4,8 +4,9 @@ Please setup the build environment by following the instructions in Chromium's w
  * [Setting up the environment for Linux](http://code.google.com/p/chromium/wiki/LinuxBuildInstructionsPrerequisites).
  * [Setting up the environment for Android](http://code.google.com/p/chromium/wiki/AndroidBuildInstructions#Install_prerequisites).
 
+Additionally, make sure you have properly transferred your public SSH key(s) to GitHub. See this [help page](https://help.github.com/categories/56/articles) for more information.
+
 ### Get the code
-Before start, ssh key needs to be configured correctly to fetch code from github. Refering [Github help](https://help.github.com/categories/56/articles).
 
 Crosswalk uses `gclient` to manage the code and dependencies. To get `gclient` tool, you should install [depot_tools](http://www.chromium.org/developers/how-tos/install-depot-tools).
 
