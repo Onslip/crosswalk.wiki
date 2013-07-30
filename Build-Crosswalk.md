@@ -52,7 +52,7 @@ To build the tests, execute:
     ninja -C out/Release xwalk_unittest
     ninja -C out/Release xwalk_browsertest
 
-#### * Build Instructions for Android
+#### Build Instructions for Android
 Setup enviroment for Android build
 
     . xwalk/build/android/envsetup.sh --target-arch=x86
