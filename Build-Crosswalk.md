@@ -94,6 +94,6 @@ What the commands above do are create a new git tree containing all the source f
 
 After that, `gbs` can be run as usual:
 
-    gbs build -A i586
+    gbs build -A i586 --threads=[your cpu core number + 1]
 
 By default, the generated RPM files should be in `~/GBS-ROOT/local/repos/<repository name>/i586/RPMS`.
