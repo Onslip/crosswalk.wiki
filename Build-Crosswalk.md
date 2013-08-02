@@ -97,3 +97,6 @@ After that, `gbs` can be run as usual:
     gbs build -A i586 --threads=[your cpu core number + 1]
 
 By default, the generated RPM files should be in `~/GBS-ROOT/local/repos/<repository name>/i586/RPMS`.
+
+#### CAUTION!
+don't link symbolic your GBS-ROOT. It guides you hellgate.
