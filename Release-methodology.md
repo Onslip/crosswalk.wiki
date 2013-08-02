@@ -1,7 +1,10 @@
 # Release Methodology
-Crosswalk releases are based on timing, not on functionality--a release is made available based on a scheduled calendar release target instead of a set level of features.
+The Crosswalk release cycle is based on the Chromium release cycle. Those familiar with the cadence and evolving stability in the various Chromium channels will be familiar with the Crosswalk release cycle.
+
+In general, Crosswalk releases are based on timing, not on functionality--a release is made available based on a scheduled calendar release target instead of a set level of features.
 
 The release schedule follows a six week cascading release methodology as follows: 
+
 * Development of new features occurs on the master tip of the Crosswalk GIT tree. 
 * Every six weeks a branch is made on the tip which is then used to stabilize for a Crosswalk release. That branch point starts the beginning of the Beta phase for a given release. 
 * After six weeks of stabilization and bug fixes, and if the Beta branch passes QA metrics, it is promoted to being the Stable release. 
@@ -16,9 +19,6 @@ This allows a greater stability in the releases, faster accommodation of industr
 ## Stable Branch
 The stable branch only sees security and critical bug fixes. Critical bugs include crashes, major resource leaks, and similar broad impacting bugs.
 
-## Functional Targets and the Crosswalk Release Methodology
-The integration of Crosswalk into a 3rd party offering may be hinged on functionality and capabilities of Crosswalk. As such, features and functionality are implemented in a prioritized order to meet those 3rd party requirements as quickly and efficiently as possible. Release Targets will be identified for functionality, however the Crosswalk release methodology dictates that releases happen even if intended new functionality is not available.
-
 The result of this process is that a “stable” release of Crosswalk does not mean it is functionally complete for a given usage--only that the features and functionality contained in that release are stable, as defined by the Crosswalk validation and quality assurance teams. The quantitative metrics for defining stable are TBD.
 
 ## Crosswalk Binaries
@@ -26,7 +26,7 @@ As mentioned previously, Crosswalk development occurs in three areas: master (tr
 
 The **Canary build** is generated on a frequent basis (sometimes daily) based on a recent tip of master that passes a full build and automatic basic acceptance test. The Canary build lets developers that are interested in the absolute latest features, and which don’t want to build Crosswalk themselves, an easy option for working with the latest Crosswalk releases.
 
-The **Beta build** is intended primarily for application developers looking to test their application against any new changes to Crosswalk, or to use new features intended to land in the next Stable cycle. Beta builds are published based on ABAT, manual testing results, and functionality changes. There is an expected level of stability with Beta releases, however it is still Beta and may contain significant bugs.
+The **Beta build** is intended primarily for application developers looking to test their application against any new changes to Crosswalk, or to use new features intended to land in the next Stable cycle. Beta builds are published based on automated basic acceptance tests (ABAT), manual testing results, and functionality changes. There is an expected level of stability with Beta releases, however it is still Beta and may contain significant bugs.
 
 The **Stable releases** are end-user targeting releases. Once a Crosswalk release is promoted to the Stable channel, that release will only see new binaries for critical bugs and security issues.
 
