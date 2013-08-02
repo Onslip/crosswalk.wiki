@@ -1,12 +1,12 @@
 # Release Methodology
-Crosswalk releases are based on timing, not on functionality. 
+Crosswalk releases are based on timing, not on functionality--a release is made available based on a scheduled calendar release target instead of a set level of features.
 
 The release schedule follows a six week cascading release methodology as follows: 
 * Development of new features occurs on the master tip of the Crosswalk GIT tree. 
 * Every six weeks a branch is made on the tip which is then used to stabilize for a Crosswalk release. That branch point starts the beginning of the Beta phase for a given release. 
 * After six weeks of stabilization and bug fixes, and if the Beta branch passes QA metrics, it is promoted to being the Stable release. 
 
-This means the introduction of a new feature landing on the master tip of Crosswalk will take between six and twelve weeks before it can possibly land in a Stable release.
+A new feature landing on the master tip of Crosswalk will take between six and twelve weeks before it can possibly land in a Stable release.
 
 ## Beta Branch
 Once a branch is created for the stabilization process no new features are added to the tree. If a feature has not landed by the beginning of the Beta phase, it must wait until the following Beta release cycle (six weeks) to begin. New features may be removed from the Beta branch if they are unstable and can not be fixed in order to meet the Stable release metrics.
