@@ -99,4 +99,5 @@ After that, `gbs` can be run as usual:
 By default, the generated RPM files should be in `~/GBS-ROOT/local/repos/<repository name>/i586/RPMS`.
 
 #### CAUTION!
-don't link symbolic your GBS-ROOT. It guides you hellgate.
+* don't link symbolic your GBS-ROOT. It guides you hellgate.
+* the GBS root has to be on the same partition as the /
