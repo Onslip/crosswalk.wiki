@@ -12,3 +12,9 @@ TBD
 
 ### Design
 TBD
+
+> How to crash Browser?
+chrome --enable-crash-reporter-for-testing --crash-test
+
+> How to crash Renderer?
+type about:crash in the omnibox
