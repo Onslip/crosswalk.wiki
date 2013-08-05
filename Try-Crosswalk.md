@@ -24,6 +24,8 @@ You should see a native app window that renders the `www.google.com` page. Refer
 ### Package Your Web App  
 Given a web app written in HTML5 and Javascript with an `index.html` entry page, this binary allows you to package it into a native app installer.
 
+You can also pack a manifest.json file with your application. Reference [Crosswalk manifest](https://github.com/otcshare/crosswalk/wiki/Crosswalk-manifest) to see how to write a manifest file.
+
 #### For Windows Installer
 The `create_windows_installer.bat` contained in the Crosswalk binaries is used to package a web app into a native app installer. 
 
