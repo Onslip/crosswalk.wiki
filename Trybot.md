@@ -7,21 +7,20 @@ Github Worker is a standalone server to help sync the github repos and trybot se
         Pulling the status of           Pulling the status of
              pull requests                   trybot builds
 GITHUB <======================== WORKER =====================> TRYBOT
-   | ------Created/Updated--------> | ------Auto trigger -------> |
-   | <---Update the dashboard------ |                             |
-   |                                | --run_trybot_github.sh----> |
-   | <---Update the dashboard------ |                             |
-   |                                |                             |
-   |                                | <---Finished the build----- |
-   | <----Update the dashboard----- |                             |
-   | -Trigger rebuild by reviewers- |                             |
-   |                                | ---run_trybot_github.sh---> |
-   |                                |                             |
+  | ------Created/Updated--------> |                             |
+  |                                | ------Auto trigger -------> |
+  | <---Update the dashboard------ |                             |
+  |                                | --run_trybot_github.sh----> |
+  | <---Update the dashboard------ |                             |
+  |                                | <---Finished the build----- |
+  | <----Update the dashboard----- |                             |
+  | -Trigger rebuild by reviewers- |                             |
+  |                                | ---run_trybot_github.sh---> |
 ~~~
 1. WORKER monitors the status of pull requests in GITHUB repos by [Github API](http://developer.github.com/)
 2. WORKER monitors the status of TRYBOT by the JSON API provided by http://wrt-buildbot.bj.intel.com/buildbot/json/help
-3. run_trybot_github.sh is a wrap script to run depot_tools/trychange.py to create the build in trybot.
-4. The dashboard in GITHUB repo actually is a comment sent by the WORKDER, which can be updated by reviewers and WORKER. 
+3. The dashboard in GITHUB repo actually is a comment sent by the WORKER, which can be updated by reviewers and WORKER. 
+4. run_trybot_github.sh is a wrap script to run depot_tools/trychange.py to create the build in trybot.
 5. Reviewers can select the bots they want to try.
 6. Reviewers can select the bots to rebuild the patches.
  
@@ -38,7 +37,7 @@ GITHUB <======================== WORKER =====================> TRYBOT
 
 ### Codes ###
  * src/index.js
-   Interface to start the WORDER.
+   Interface to start the WORKER.
  * lib/daemon.js
    Main implementation of WORKER. Main loop in the file, call github API to fetch the events/status of pull requests; Handle the state machine of pull requests; etc.
  * lib/common.js
