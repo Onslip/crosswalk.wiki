@@ -4,19 +4,19 @@ Github Worker is a standalone server to help sync the github repos and trybot se
 
 ### Structure and Design ###
 ~~~
-          Pulling the status of pull requests                Pulling the status of trybot builds
-GITHUB <======================================= WORDER ============================================> TRYBOT
- 
-  |      -----------Created/Updated----------->   |     ------------Auto trigger ----------------->    |
-  |      <--------Update the dashboard---------   |                                                    |
-  |                                               |     ----------run_trybot_github.sh------------>    |
-  |      <--------Update the dashboard---------   |                                                    |
-  |                                               |                                                    |
-  |                                               |     <----------Finished the build--------------    |
-  |      <--------Update the dashboard---------   |                                                    |
-  |      -----Trigger rebuild by reviewers-----   |                                                    |
-  |                                               |     ----------run_trybot_github.sh------------>    |
-  |                                               |                                                    |
+        Pulling the status of           Pulling the status of
+             pull requests                   trybot builds
+GITHUB <======================== WORKER =====================> TRYBOT
+   | ------Created/Updated--------> | ------Auto trigger -------> |
+   | <---Update the dashboard------ |                             |
+   |                                | --run_trybot_github.sh----> |
+   | <---Update the dashboard------ |                             |
+   |                                |                             |
+   |                                | <---Finished the build----- |
+   | <----Update the dashboard----- |                             |
+   | -Trigger rebuild by reviewers- |                             |
+   |                                | ---run_trybot_github.sh---> |
+   |                                |                             |
 ~~~
 1. WORKER monitors the status of pull requests in GITHUB repos by [Github API](http://developer.github.com/)
 2. WORKER monitors the status of TRYBOT by the JSON API provided by http://wrt-buildbot.bj.intel.com/buildbot/json/help
