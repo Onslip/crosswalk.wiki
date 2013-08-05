@@ -51,5 +51,5 @@ GITHUB <======================== WORKER =====================> TRYBOT
  * lib/dashboard.js
    Interface to interact with the github comments.
  * lib/db.js
-   Connect the mondoDB.
+   Connect the mongoDB.
    
