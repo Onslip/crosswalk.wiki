@@ -1,5 +1,5 @@
 # Release Methodology
-The Crosswalk release cycle is based on the Chromium release cycle. Those familiar with the cadence and evolving stability in the various Chromium channels will be familiar with the Crosswalk release cycle.
+The Crosswalk release cycle is modeled on the Chromium release cycle. Those familiar with the cadence and evolving stability in the various Chromium channels will be familiar with the Crosswalk release cycle.
 
 In general, Crosswalk releases are based on timing, not on functionality--a release is made available based on a scheduled calendar release target instead of a set level of features.
 
