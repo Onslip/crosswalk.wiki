@@ -7,8 +7,8 @@ Crosswalk Extensions allow exposing new functionality to JavaScript environment 
 #### Development
 
 * [GitHub Issues](https://github.com/otcshare/crosswalk/issues?labels=Extensions&state=open): extension related issues on GitHub.
-* [Message passing based extensions](wiki/Message-passing-extensions): original design document.
+* [Message passing based extensions](Message-passing-extensions): original design document.
 * Archives of previous research
- * [NPRuntime based Web API Extension](wiki/NPRuntime-Based-WebAPI-Extension-Framework)
- * [Extensions and Packaged Apps](wiki/Extensions-and-Packaged-Apps)
- * [Web API extension comparison](wiki/Web-API-Extension-Comparison)
+ * [NPRuntime based Web API Extension](NPRuntime-Based-WebAPI-Extension-Framework)
+ * [Extensions and Packaged Apps](Extensions-and-Packaged-Apps)
+ * [Web API extension comparison](Web-API-Extension-Comparison)
