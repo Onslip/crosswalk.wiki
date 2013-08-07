@@ -15,6 +15,7 @@ The Crosswalk project is aimed at producing a portable runtime for apps written 
 * [Try Crosswalk](wiki/Try-Crosswalk)
 * [Crosswalk Command Line Options](wiki/Crosswalk-Command-Line-Options)
 * [Chromium command line switches](http://peter.sh/experiments/chromium-command-line-switches/) (external link) could be useful for developers (e.g. ```--allow-file-access-from-files```)
+* [Writing a Crosswalk Extension](wiki/Writing-Crosswalk-Extension)
 * [Experimental JS APIs](wiki/Experimental-APIs)
 
 
@@ -30,6 +31,7 @@ We are also on IRC : #crosswalk on otcirc.jf.intel.com:6697
 * [Development Tasks](wiki/Development-Tasks)
 * [Standardization Tasks](wiki/Standardization-Tasks)
 * [[Crosswalk on Android]]
+* [Crosswalk Extensions](wiki/Crosswalk-Extensions)
 
 ## Crosswalk's infrastructure
 * [Testing Framework](wiki/Crosswalk-testing-framework) 
@@ -39,20 +41,6 @@ We are also on IRC : #crosswalk on otcirc.jf.intel.com:6697
 * [[How to checkout Chromium/Blink for Development|Chromium-Checkout]]
 * [How to contribute a patch in Chromium/Blink](wiki/Contribute-a-patch-in-Blink-Chromium)
 * [Tips and Tricks for Chromium Committers](wiki/Tips-and-Tricks-for-Chromium-Committers)
-
-## Extensions
-
-Extensions provide ways to make more APIs available for Crosswalk users, as well as providing a way to allow them to make their own APIs. 
-
-**Status 2013-06-28**: Currently Crosswalk implements the message passing based extensions but there's a team looking into using NPRuntime as well.
-
-* [Issues](https://github.com/otcshare/crosswalk/issues?labels=Extensions&state=open): extension related issues on GitHub.
-* [NPRuntime based Web API Extension](wiki/NPRuntime-Based-WebAPI-Extension-Framework)
-* [Message passing based extensions](wiki/Message-passing-extensions)
-* [Extensions and Packaged Apps](wiki/Extensions-and-Packaged-Apps)
-* [Web API extension comparison](wiki/Web-API-Extension-Comparison)
-* [Running Brackets with Crosswalk](wiki/Running-Brackets)
-* [Running Tizen Device API with Crosswalk](wiki/Running-Tizen-Device-API)
 
 ## Other resources
 * [Android WebView](wiki/Android-WebView)
