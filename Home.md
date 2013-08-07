@@ -15,9 +15,8 @@ The Crosswalk project is aimed at producing a portable runtime for apps written 
 * [Try Crosswalk](wiki/Try-Crosswalk)
 * [Crosswalk Command Line Options](wiki/Crosswalk-Command-Line-Options)
 * [Chromium command line switches](http://peter.sh/experiments/chromium-command-line-switches/) (external link) could be useful for developers (e.g. ```--allow-file-access-from-files```)
-* [Writing a Crosswalk Extension](wiki/Writing-Crosswalk-Extension)
 * [Experimental JS APIs](wiki/Experimental-APIs)
-
+* [Crosswalk Extensions](wiki/Crosswalk-Extensions)
 
 If you any question on how to use Crosswalk you can ask on the mailing list : http://linux.intel.com/mailman/listinfo/cameo-help
 We are also on IRC : #crosswalk on otcirc.jf.intel.com:6697
@@ -31,7 +30,6 @@ We are also on IRC : #crosswalk on otcirc.jf.intel.com:6697
 * [Development Tasks](wiki/Development-Tasks)
 * [Standardization Tasks](wiki/Standardization-Tasks)
 * [[Crosswalk on Android]]
-* [Crosswalk Extensions](wiki/Crosswalk-Extensions)
 
 ## Crosswalk's infrastructure
 * [Testing Framework](wiki/Crosswalk-testing-framework) 
