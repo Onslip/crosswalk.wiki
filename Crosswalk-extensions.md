@@ -1,8 +1,8 @@
 Crosswalk Extensions allow exposing new functionality to JavaScript environment of your application. This functionality can be implemented in native code.
 
-* [Writing a Crosswalk Extension](wiki/Writing-a-Crosswalk-Extension)
-* [Running Brackets with Crosswalk](wiki/Running-Brackets): Brackets editor is used as a test case for Crosswalk Extensions.
-* [Running Tizen Device API with Crosswalk](wiki/Running-Tizen-Device-API)
+* [Writing a Crosswalk Extension](Writing-a-Crosswalk-Extension)
+* [Running Brackets with Crosswalk](Running-Brackets): Brackets editor is used as a test case for Crosswalk Extensions.
+* [Running Tizen Device API with Crosswalk](Running-Tizen-Device-API)
 
 #### Development
 
