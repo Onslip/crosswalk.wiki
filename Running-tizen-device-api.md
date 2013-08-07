@@ -10,15 +10,15 @@ Currently [Tizen Device API](https://developer.tizen.org/help/topic/org.tizen.we
 
 1. `cd tizen-extensions-crosswalk`
 
-1. export XWALK_SOURCE_DIR=~/dev/crosswalk/src/xwalk
+1. `export GYP_GENERATORS=ninja`
 
-1. ./configure or `gyp -D build=Release -D type=desktop -D xwalk_path=$XWALK_SOURCE_DIR --depth=. tizen-wrt.gyp` for Release build.
+1. ./configure or `gyp -D extension_build_type=Release --depth=. tizen-wrt.gyp` for Release build. Add `-D extension_host_os=desktop` for desktop environment.
 
 1. ninja -C out/Default
 
 1. There should be several libtizen_xxx.so under `~/dev/tizen-extensions-crosswalk/out/Default` file after make runs.
 
-1. `./run.sh`
+1. `./run.sh` (make sure xwalk in your $PATH)
 
 ### BKMs
 #### Remote debugging
