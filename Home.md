@@ -43,6 +43,7 @@ We are also on IRC : #crosswalk on otcirc.jf.intel.com:6697
 ## Other resources
 * [Android WebView](wiki/Android-WebView)
 * [Tizen 2.1 Features and Tasks](wiki/Tizen-2.1-WRT-features-and-related-tasks)
+* [[Tizen Integration]]
 * [Linux Debugging](wiki/Linux-Debugging)
 * [Web API Extension Policy](wiki/Web-API-Extension-Policy)
 * [Working with Github Issue Tracker] (wiki/Working-with-Github-Issue-Tracker)
