@@ -24,12 +24,12 @@ app_efl_main(&argc, &argv, &event_callback, &ad);
 
 ```
 * app_efl_main() calls elm_init() and elm_run().
-** So XWalk aura runtime is integrated with ecore main loop.
+ * So XWalk aura runtime is integrated with ecore main loop.
 
 ## Integration with Tizen Window Manager
 * Illume2 is the window manager part of Tizen OS and communicates elementary via the x11 protocol (Couple of atoms with some information).
 * There are two options: Communication using the atoms, or Implementing elementary window wrapper.
 * XWalk chooses implementing elementary window wrapper because:
-** Prevent from depending Illume2's implementation detail.
-** XWalk already is integrated with ecore main loop, so it is easy to make elementary window.
+ * Prevent from depending Illume2's implementation detail.
+ * XWalk already is integrated with ecore main loop, so it is easy to make elementary window.
 
