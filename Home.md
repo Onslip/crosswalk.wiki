@@ -3,7 +3,7 @@ Welcome to the Crosswalk project wiki.
 
 Here you will find all the resources needed to use or work with Crosswalk and related projects.
 
-The Crosswalk project is aimed at producing a portable runtime for apps written in HTML5, CSS and JavaScript.  For the high-level description, look [here.](https://stg.cameoruntime.org/)
+The Crosswalk project is aimed at producing a portable runtime for apps written in HTML5, CSS and JavaScript.  For the high-level description, see [[Crosswalk-explained]].
 
 * [Frequently Asked Questions](wiki/FAQ)
 * [Crosswalk explained](wiki/Crosswalk-explained)
@@ -18,8 +18,7 @@ The Crosswalk project is aimed at producing a portable runtime for apps written 
 * [Experimental JS APIs](wiki/Experimental-APIs)
 * [Crosswalk Extensions](wiki/Crosswalk-Extensions)
 
-If you any question on how to use Crosswalk you can ask on the mailing list : http://linux.intel.com/mailman/listinfo/cameo-help
-We are also on IRC : #crosswalk on otcirc.jf.intel.com:6697
+If you any question on how to use Crosswalk you can ask on IRC. On freenode.net, we hang out on the #crosswalk channel.
 
 ## For Developers
 * [Build Crosswalk](wiki/Build-Crosswalk)
