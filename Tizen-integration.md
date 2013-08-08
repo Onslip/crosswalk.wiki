@@ -1,3 +1,9 @@
+# Build
+* Define tizenos variable to build XWalk for Tizen OS
+```
+> ./xwalk/gyp_xwalk -Dtizenos=1 -Duse_aura=1 -Duse_gconf=0 -Duse_xi2_mt=2
+```
+
 # Integration points
 ## Integration with Tizen framework.
 * XWalk runtime should handle various callbacks: pause, resume, low_battery, device_orientation, etc.
@@ -32,4 +38,3 @@ app_efl_main(&argc, &argv, &event_callback, &ad);
 * XWalk chooses implementing elementary window wrapper because:
  * Prevent from depending Illume2's implementation detail.
  * XWalk already is integrated with ecore main loop, so it is easy to make elementary window.
-
