@@ -1,3 +1,5 @@
+### This document is deprecated. It will be removed.
+
 # Build
 * Define tizenos variable to build XWalk for Tizen OS
 ```
