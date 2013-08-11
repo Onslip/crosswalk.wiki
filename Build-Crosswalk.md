@@ -15,6 +15,11 @@ If you are building Crosswalk for Android, you should first set the `XWALK_OS_AN
 #### Run `gclient`
 Crosswalk uses `gclient` to manage the code and dependencies. To get `gclient` tool, you should install [depot_tools](http://www.chromium.org/developers/how-tos/install-depot-tools).
 
+First, you need to create a source directory:
+
+    mkdir ~/git/crosswalk
+    cd ~/git/crosswalk
+
 Execute the following command to gclient auto-generate `.gclient` file.
 
     gclient config --name=src/xwalk \
