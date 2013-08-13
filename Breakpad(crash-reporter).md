@@ -19,3 +19,9 @@ chrome --enable-crash-reporter-for-testing --crash-test
 
 ### How to test crash Renderer?
 type about:crash in the omnibox
+
+### Crash sequence in Browser
+
+
+### Crash sequence in Renderer
+
