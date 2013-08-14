@@ -1,4 +1,4 @@
-Aligned with the [[High-level-roadmap#roadmap-for-system-application-and-related-work|High-level roadmap for System Application and related work]], we have identified a list of standardization tasks that we need to get started with. We hope to get to a point where we have clear visibility and accountability for contributions from each team/site, assuming responsibility for sub-tasks of Crosswalk.
+We have identified a list of standardization tasks that we need to get started with. We hope to get to a point where we have clear visibility and accountability for contributions from each team/site, assuming responsibility for sub-tasks of Crosswalk.
 
 The page shares its basic structure and boilerplate with [[Development-Tasks|Development tasks]] for consistency.
 
@@ -24,11 +24,13 @@ Managing multiple windows is an important use case in non-mobile contexts. Hongb
 
 Related to multiple window support, we need to investigate how to prevent race conditions (see [[issue #100|https://github.com/sysapps/runtime/issues/100]]). [[Event pages|http://developer.chrome.com/dev/extensions/event_pages.html]] used by Chrome Packaged Apps is one model to learn from.
 
-Should investigate if <code>window.open()</code> will address all requirements for creating new windows. See also <code>chrome.app.window</code> which provides a more expressive API.
+Should investigate if <code>window.open()</code> will address all requirements for creating new windows. See also <code>chrome.app.window</code> which provides a more expressive API. Hongbo put up a rough draft of the [[Windowing API|http://htmlpreview.github.io/?http://raw.github.com/hmin/display-api/master/windowing.html]] that can be used as input to the group.
 
 ==== System messages ====
 
 Event registration for system messages is currently unspecified, see [[issue #73|https://github.com/sysapps/runtime/issues/73]]. See also [[event registration|http://developer.chrome.com/dev/extensions/event_pages.html#registration]] in the event page model of Chrome Packaged Apps.
+
+[[Broadcast messages to same-origin globals API|https://www.w3.org/Bugs/Public/show_bug.cgi?id=22628]] (see the comments 2 and 3, a strawman proposal) could address requirements for system messages (similar to SharedWorker-based messaging).
 
 ==== Application lifecycle ====
 
@@ -48,3 +50,20 @@ Clarify how the app lifecycle works, especially pausing/suspending. Perhaps add 
 *** <code>chrome.app.runtime.on{Launched|Restarted}</code>
 
 For comparison with native, see [[iOS App States and Multitasking|http://developer.apple.com/library/ios/#documentation/iphone/conceptual/iphoneosprogrammingguide/ManagingYourApplicationsFlow/ManagingYourApplicationsFlow.html]]
+
+==== Manifest ====
+
+The discussion around Manifest is happening in [[WebApps working group|http://lists.w3.org/Archives/Public/public-webapps/]], no consensus yet.
+
+The Event Page and Manifest integration needs to be specified. Pointers to relevant discussion below for follow-up:
+
+"And if we want to enable event pages/workers to have synchronous access to
+its visible tabs, then a manifest could be used to describe the scope of
+that event page/worker such that the UA can make sure to put all relevant
+tabs in the same process." -[[Jonas of Moz|http://lists.w3.org/Archives/Public/public-webapps/2013AprJun/0979.html]]
+
+"Navigation Controller solves the grouping of a set of pages using an
+origin plus wildcard matching for a set of URLs, although as currently
+proposed a subset of those URLs might be something else altogether
+again, without much declarative control. For event pages/workers you'll want something similar. To identify
+what a URL's associated event page/worker is." -[[Anne of Moz proposes|http://lists.w3.org/Archives/Public/public-webapps/2013AprJun/0946.html]]
