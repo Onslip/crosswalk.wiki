@@ -1,4 +1,3 @@
-
 It's very important to understand that we are dealing with three projects here: Ozone-Wayland, Chromium and Crosswalk. Ozone-Wayland is the Wayland specific implementation of Chromium's Aura UI framework, and Crosswalk should be a consumer only of these two projects. 
 
 At the moment the otcshare/ozone-wayland repository is private to otcshare group (https://github.com/otcshare/ozone-wayland) , but once we get the open-source PDT approval then we'll be open to the general public. Therefore, **all the information concerning Crosswalk, tasks, priorities and Intel specific should be kept on this wiki, while the ones targeting more general development of Ozone-Wayland will go there, if not in Chromium upstream wiki**.
@@ -26,7 +25,7 @@ All tasks should be coordinated with Tiago Vignatti and Kalyan Kondapally.
 
 # Crosswalk tasks
 
-All tasks should be coordinated with Tiago Vignatti and Kalyan Kondapally.
+All tasks should be coordinated with Caio, DS and Joone.
 
 
 
