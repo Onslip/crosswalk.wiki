@@ -1,15 +1,16 @@
-# Idea
-As our strategy of using Chromium as our engine of choice, we need Wayland support as some of our Linux target platforms are using that as the default (please check [Roadmap](High-level-roadmap)), so we at Intel are committed on doing such changes.
+# Development
 
-# Design
+Chromium's Wayland implementation happens in a separate module of the Chromium upstream tree:
 
-<center>
-<img src="https://raw.github.com/tiagovignatti/misc/master/chromium-2013-06-07.png" height="300px" width="auto"/>
-</center>
+https://github.com/otcshare/ozone-wayland
+
+At the moment the otcshare/ozone-wayland repository is private to otcshare group, but once we get the open-source PDT approval then we'll be open to the general public. **Therefore, all the information concerning Crosswalk, tasks, priorities and Intel specific should be kept on this wiki, while the ones targeting more general development of Ozone-Wayland will go there**.
 
 # Tasks
 
-**Everything** should be target upstream, within Chromium community; we haven't identified any tasks that the development should not happen there so far. Tasks should be coordinated with Tiago Vignatti a priori.
+This are the tasks
+
+**Everything** should target upstream, within Chromium community; we haven't identified any tasks that the development should not happen there so far. Tasks should be coordinated with Tiago Vignatti a priori.
 
 * Submit first batch to upstream review:
   * https://github.com/tiagovignatti/misc/tree/master/chromium
@@ -17,21 +18,22 @@ As our strategy of using Chromium as our engine of choice, we need Wayland suppo
   * contact Google lead developers (DONE by Tiago)
   * waiting Google's response how to proceed (BLOCKED on Google)
 
-* port Chrome browser:
-  * should be fairly straightforward to be honest
-  * task estimation:  1 or 2 weeks.
-
 * use command-buffer instead in-process whenever using 3D contexts:
   * cross-process image transport should be implemented
+  * task estimation: 4 weeks.
+
+* Use headless Weston for testing units
+  * just like xvfb is being used now on X11 platform, we'd need a Weston for Wayland.
   * task estimation: 2 weeks.
 
 * Implement cursor routines for DesktopWindowHostWayland
   * cursors changes are not handled at the moment
   * task estimation: a few days
 
-* Use headless Weston for testing units
-  * just like xvfb is being used now on X11 platform, we'd need a Weston for Wayland.
-  * task estimation: 1 week.
+* port Chrome browser:
+  * should be fairly straightforward to be honest but priority is low in face of Crosswalk.
+  * task estimation:  1 or 2 weeks.
+
 
 ## Tasks completed
 
