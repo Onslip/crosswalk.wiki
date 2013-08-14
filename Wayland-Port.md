@@ -8,10 +8,11 @@ At the moment the otcshare/ozone-wayland repository is private to otcshare group
 
 # Tasks
 
-This are the tasks
+It's very important to differentiate tasks that are Wayland specific, from the one that goes to Chromium upstream and what consumers of those two projects need (Crosswalk). So in theory we're dealing with three projects here and that's how we should organize ourselves.
 
-**Everything** should target upstream, i.e. Chromium community and Ozone-Wayland; we haven't identified any tasks that the development should not happen there so far. Tasks should be coordinated with Tiago Vignatti and Kalyan Kondapally.
+All tasks should be coordinated with Tiago Vignatti and Kalyan Kondapally.
 
+## Ozone-Wayland tasks:
 
 * use command-buffer instead in-process whenever using 3D contexts:
   * cross-process image transport should be implemented
@@ -29,8 +30,14 @@ This are the tasks
   * should be fairly straightforward to be honest but priority is low in face of Crosswalk.
   * task estimation:  1 or 2 weeks.
 
+## Chromium
 
-## Tasks completed
+## Crosswalk
+
+
+
+
+# Tasks completed
 
 * Submit first batch to upstream review:
   * https://github.com/tiagovignatti/misc/tree/master/chromium
