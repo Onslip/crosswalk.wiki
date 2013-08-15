@@ -4,7 +4,7 @@
 xwalk_android_gyp -Dandroid_full_debug=1
 ninja -C out/Debug xwalk_core_shell_apk
 ```
-## Install Apps
+## Install App
 ```
 adb install -r out/Debug/apks/XWalkCoreShell.apk
 ```
