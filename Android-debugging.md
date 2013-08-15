@@ -21,7 +21,7 @@ adb_gdb_xwalk_core_shell --verbose --sandboxed=[0-6]
 ```
 * If you wan't to debug the startup process
 ```
-#Edit a file named 'xwview-shell-command-line'
+#Edit a file named 'xwview-shell-command-line' with content:
 Xwalk --wait-for-debugger
 #Then push it to device
 adb push xwview-shell-command-line /data/local/tmp/xwview-shell-command-line
@@ -37,4 +37,8 @@ New -> Android -> Android Project from Existing Code -> point to XwalkCore proje
 ```
 add Java code of xwalk, base, content, ui... to project
 ```
-* Launch application
+* Launch application to debug, you can use command line to control debug the startup
+```
+#In xwview-shell-command-line, write content as follow and push it to device
+XWalk --wait-for-java-debugger
+```
