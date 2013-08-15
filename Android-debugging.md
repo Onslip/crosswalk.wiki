@@ -2,4 +2,16 @@
 ```
 . xwalk/build/android/envsetup.sh --target-arch=x86
 xwalk_android_gyp -Dandroid_full_debug=1
+ninja -C out/Debug xwalk_core_shell_apk
+```
+## Install Apps
+```
+adb install -r out/Debug/apks/XWalkCoreShell.apk
+```
+
+## Debug Native Code with "adb_gdb*"
+* On Device, launch the App
+* On Host machine, to debug the browser process, use:
+```
+adb_gdb_xwalk_core_shell --verbose
 ```
