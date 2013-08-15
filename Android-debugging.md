@@ -19,3 +19,9 @@ adb_gdb_xwalk_core_shell --verbose
 ```
 adb_gdb_xwalk_core_shell --verbose --sandboxed=[0-6]
 ```
+
+## Debug Java code with Eclipse
+* Import the project into Eclipse workspace:
+```
+New -> Android -> Android Project from Existing Code -> point to XwalkCore project root($src/runtime/android/shell)
+```
