@@ -24,7 +24,7 @@ Managing multiple windows is an important use case in non-mobile contexts. Hongb
 
 Related to multiple window support, we need to investigate how to prevent race conditions (see [[issue #100|https://github.com/sysapps/runtime/issues/100]]). [[Event pages|http://developer.chrome.com/dev/extensions/event_pages.html]] used by Chrome Packaged Apps is one model to learn from.
 
-Should investigate if <code>window.open()</code> will address all requirements for creating new windows. See also <code>chrome.app.window</code> which provides a more expressive API. Hongbo put up a rough draft of the [[Windowing API|http://htmlpreview.github.io/?http://raw.github.com/hmin/display-api/master/windowing.html]] that can be used as input to the group.
+Should investigate if <code>window.open()</code> will address all requirements for creating new windows. See also <code>chrome.app.window</code> which provides a more expressive API. Hongbo put up a rough draft of the [[Windowing API|http://htmlpreview.github.io/?http://raw.github.com/hmin/display-api/master/windowing.html]] that can be used as input to the group. See also Mozilla's [[extensions to window.open()|https://developer.mozilla.org/en-US/docs/Web/API/window.open#Features_requiring_privileges]] that require privileges.
 
 ==== System messages ====
 
