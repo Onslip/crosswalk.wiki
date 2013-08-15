@@ -5,13 +5,8 @@ Crosswalk on Android can support packaging with XDK and Cordova and SysApps.
  * SysApps
 
 ## Architecture and Components
-  Crosswalk Runtime  
- \------------------------------  
-   Crosswalk Runtime Core  
- \------------------------------  
-   Content API  
- \------------------------------  
-   Blink  
+Web App APK: HTML/JS/CSS + Android manifest, resources + Java wrapper(calling crosswalk runtime)  
+Runtime library APK: Crosswalk Runtime -> Crosswalk Runtime Core -> Content API -> Blink  
   
 ## Proposal
  * The reasons to partition this to several components are:
