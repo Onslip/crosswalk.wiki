@@ -25,3 +25,7 @@ adb_gdb_xwalk_core_shell --verbose --sandboxed=[0-6]
 ```
 New -> Android -> Android Project from Existing Code -> point to XwalkCore project root($src/runtime/android/shell)
 ```
+* Add third party dependencies to project
+```
+add Java code of xwalk, base, content, ui... to project
+```
