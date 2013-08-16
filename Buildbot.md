@@ -46,3 +46,27 @@ Host name                                  | Role                | GUI    | How 
 | builder-aura1.sh.intel.com               | dev-wrt-aura        | VNC    | cd ~/build/wrt-aura-builder/build-infrastructure/slave && ./run_dev_wrt_aura_build.sh
 | builder-tizen1.sh.intel.com              | dev-wrt-tizen       | VNC    | cd ~/build/wrt-tizen-builder/build-infrastructure/slave && ./run_dev_wrt_tizen_build.sh
 ~~~
+
+## Guidlines&Suggestions ##
+1. OS disk should be separated with slave disk
+  * OS disk contains OS plus build required tools, better be located at /vmfs/volumes/storage/ (this is a 1T raid1 disks)
+  * Slave disk contains build directory(build-infrastructure, depot_tools), better be located at /vmfs/volumes/ssd-raid0/ (because ssd disks idealy has better access time, which satisfy chromium huge code base) 
+1. One VM -> One OS disk -> Multiple slave disks (depend on how many slaves you want to deploy on one VM)
+1. Shutdown VM if you want to copy some disk file. 
+
+## BKMs ##
+
+### How to add a new VM ###
+ 1. Login wrtvms.bj.intel.com via vSphere client (if not install, get it from https://wrtvms.bj.intel.com/)
+ 1. Right click the server name(wrtvms.bj.intel.com) -> New Virtual Machine
+  * OS size: Linux: 10GB, windows: 40GB
+  * VM location: /vmfs/volumes/storage/<your_vm_name>
+ 1. Setup build environment by following [Build-Crosswalk](Build-Crosswalk)
+ 1. More easy way: copy existing VM OS disk will be very easy. For eg, if you want to create a new VM with Win8 SDK with VM name buildbot-slave-win100
+```
+ssh root@wrtvms.bj.intel.com
+cd /vmfs/volumes/storage/buildbot-slave-win100
+cp /vmfs/volumes/storage/buildbot-slave-win2/Win7OS.vmdk .
+cp /vmfs/volumes/storage/buildbot-slave-win2/Win7OS-flat.vmdk .
+edit the .vmx file, correct the OS filename or rename the copied vmdk 
+```
