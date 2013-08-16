@@ -94,3 +94,27 @@ git clone git@github.com:otcshare/build-infrastructure
 create build-infrastructure/site_config/.bot_password
 ```
  1. Start slave as table above.
+
+#### Socks5 proxy (Polipo)### 
+  Bulid master host socks for salves(slaves can not pass lab firewall).
+
+1. Edit /etc/polipo/config (Install polipo if do not have)
+```
+proxyAddress = "0.0.0.0"    # IPv4 only
+allowedClients = 127.0.0.1, 10.240.192.0/24
+
+socksParentProxy = "proxy.jf.intel.com:1080"
+socksProxyType = socks5
+dnsUseGethostbyname = yes
+```
+1. `sudo /etc/init.d/polipo restart`
+
+#### http/https proxy (srelay)### 
+  Bulid master host http/https for salves(slaves can not pass lab firewall).
+
+1. Download [srelay](http://socks-relay.sourceforge.net/) to $HOME/srelay/
+1. Edit $HOME/srelay/srelay.conf
+```
+0.0.0.0 any 10.7.211.16 1080
+```
+1. `sudo $HOME/srelay/srelay-0.4.8b5/srelay -a n -f -c $HOME/srelay/srelay.conf`
