@@ -1,13 +1,13 @@
-## [Build Infrastructure](https://github.com/otcshare/build-infrastructure/tree/1469_work) ##
+## Build Infrastructure ##
  * Build infrastructure is composed of trying bot and build bot.
  * Trying bot will cover linting, compiling and essential test cases, the purpose is to provide reviewer information beyond code.
  * Build bot will cover full test, the purpose is to detect regression.
- * Code is hosted at https://github.com/otcshare/build-infrastructure, branch 1469_work.
+ * Code is hosted at https://github.com/otcshare/build-infrastructure, current working branch 1469_work.
 
-## [Trying bot](Trybot) ##
+## Trying bot ##
  * Waterfall: http://wrt-buildbot.bj.intel.com/buildbot/waterfall
  * Username/password: Query halton.huo@intel.com for username/password
- * [Detailed information](Trybot)
+ * [Github worker detailed information](Trybot)
 
 ~~~
 Host name/IP                  | Role            | GUI    | How to start
@@ -23,10 +23,9 @@ Host name/IP                  | Role            | GUI    | How to start
 | 10.240.192.181              | content_win     | RDP    | In D:\build-infrastructure\slave, click run_win_try11.bat 
 | 10.240.192.183              | content_win     | RDP    | In D:\build-infrastructure\slave, click run_win_try12.bat
 | 10.240.192.174              | content_android | VNC    | cd ~/build/android-try-12/build-infrastructure/slave && ./run_linux_try.sh android-try-11
-
 ~~~
 
-## [Build bot](http://wrt-build.sh.intel.com/buildbot/waterfall) ##
+## Build bot ##
  * Waterfall: http://wrt-build.sh.intel.com/buildbot/waterfall
  * Username/password: Query shiliu.wang@intel.com for username/password
  * Detailed information
@@ -47,5 +46,3 @@ Host name                                  | Role                | GUI    | How 
 | builder-aura1.sh.intel.com               | dev-wrt-aura        | VNC    | cd ~/build/wrt-aura-builder/build-infrastructure/slave && ./run_dev_wrt_aura_build.sh
 | builder-tizen1.sh.intel.com              | dev-wrt-tizen       | VNC    | cd ~/build/wrt-tizen-builder/build-infrastructure/slave && ./run_dev_wrt_tizen_build.sh
 ~~~
-
- * 
