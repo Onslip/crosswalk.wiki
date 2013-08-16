@@ -96,7 +96,7 @@ create build-infrastructure/site_config/.bot_password
  1. Start slave as table above.
 
 ### Socks5 proxy (Polipo) ###
-  Bulid master host socks for salves(slaves can not pass lab firewall).
+  Bulid master host socks for salves(slaves can not pass lab firewall). Take wrt-buildbot.bj.intel.com for eg
 
 1. Edit /etc/polipo/config (Install polipo if do not have)
 ```
@@ -110,7 +110,7 @@ dnsUseGethostbyname = yes
 1. `sudo /etc/init.d/polipo restart`
 
 ### http/https proxy (srelay) ###
-  Bulid master host http/https for salves(slaves can not pass lab firewall).
+  Bulid master host http/https for salves(slaves can not pass lab firewall). Take wrt-buildbot.bj.intel.com for eg
 
 1. Download [srelay](http://socks-relay.sourceforge.net/) to $HOME/srelay/
 1. Edit $HOME/srelay/srelay.conf
