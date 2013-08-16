@@ -43,11 +43,13 @@ We use `gyp` to generate Crosswalk projects, go to `src` directory, execute
 
     python xwalk/gyp_xwalk -Duse_aura=1 -Duse_gconf=0 -Duse_xi2_mt=2
 
-To build the launcher, execute:
+You should now have built the projects with gyp or aura.
+
+Next, to build the launcher, execute:
 
     ninja -C out/Release xwalk
 
-To build the tests, execute:
+Optionally, to build the tests, execute:
 
     ninja -C out/Release xwalk_unittest
     ninja -C out/Release xwalk_browsertest
