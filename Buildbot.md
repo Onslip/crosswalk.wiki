@@ -70,3 +70,31 @@ cp /vmfs/volumes/storage/buildbot-slave-win2/Win7OS.vmdk .
 cp /vmfs/volumes/storage/buildbot-slave-win2/Win7OS-flat.vmdk .
 edit the .vmx file, correct the OS filename or rename the copied vmdk 
 ```
+
+### How to add a new slave ###
+ 1. Login wrtvms.bj.intel.com via vSphere client (if not install, get it from https://wrtvms.bj.intel.com/)
+ 1. Right click the slave name -> Edit settings -> Add -> Hard Disk, then restart VM
+  * Suggestion slave size: Linux: 20GB, windows: 45(GB)
+ 1. Mount newly added disk, for eg the second disk(which is first slave)
+  * For linux
+```
+sudo mkfs.ext4 /dev/sdb
+edit /etc/fstab, add the line and reboot
+/dev/sdd        /home/mrbuild/work/beta           ext4    defaults,user_xattr 0       2
+```
+  * For Windows
+```
+* Open Computer management (Menu-> right click on Computer->Manage )
+* Storage->Disk Management
+* format newly added disk in NTFS
+```
+ 4. Prepare build-infrastructure
+```
+git clone git@github.com:otcshare/build-infrastructure
+create build-infrastructure/site_config/.bot_password
+```
+ 1. Prepare depot_tools
+```
+git clone https://git.chromium.org/chromium/tools/depot_tools.git
+cd depot_tools
+```
