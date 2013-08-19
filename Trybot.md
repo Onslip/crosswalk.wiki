@@ -26,7 +26,7 @@ GITHUB <======================== WORKER =====================> TRYBOT
  
 ### Setup ###
  * Install [node](http://nodejs.org/) and [MongoDB](http://www.mongodb.org/)
- * Check out codes from powerbuilder.sh.intel.com:/home/www-data/git-repos/github-worker.git
+ * Check out codes from https://github.com/otcshare/github-worker.git
  * Configure the config file
  * Start /your/dir/to/mongoDB/bin/mongod by default setting
  * cp github-worker/src/run_trybot_github.sh to /your/dir/to/build-infrastructure/
@@ -36,20 +36,21 @@ GITHUB <======================== WORKER =====================> TRYBOT
  * Run run.sh in github-worker/src/
 
 ### Codes ###
- * src/index.js
-   Interface to start the WORKER.
- * lib/daemon.js
-   Main implementation of WORKER. Main loop in the file, call github API to fetch the events/status of pull requests; Handle the state machine of pull requests; etc.
- * lib/common.js
-   Common settings and load config.
  * src/config
    The config file, see details in the template.
- * lib/command.js
+ * src/index.js
+   Interface to start the WORKER.
+ * src/lib/daemon.js
+   Main implementation of WORKER. Main loop in the file, call github API to fetch the events/status of pull requests; Handle the state machine of pull requests; etc.
+ * src/lib/common.js
+   Common settings and load config.
+ * src/lib/command.js
    Interface to run the local command.
- * lib/github.js
+ * src/lib/trybot.js
    Interface to interact with the trybot.
- * lib/dashboard.js
+ * src/lib/dashboard.js
    Interface to interact with the github comments.
- * lib/db.js
+ * src/lib/db.js
    Connect the mongoDB.
-   
+ * src/node_modules/
+   The nodejs modules used in this project.
