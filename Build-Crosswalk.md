@@ -64,9 +64,17 @@ Generate Crosswalk projects, execute
      export GYP_GENERATORS='ninja'
      xwalk_android_gyp
 
-To build xwalk shell, execute:
+To build xwalk core and runtime shell(for developer testing purpose), execute:
 
-    ninja -C out/Release xwalk_core_shell_apk
+    ninja -C out/Release xwalk_core_shell_apk xwalk_runtime_shell_apk
+
+To build xwalk runtime library APK, execute:
+   
+   ninja -C out/Release xwalk_runtime_lib_apk
+
+To build a sample web app APK, execute:
+   
+   ninja -C out/Release xwalk_app_template_apk
 
 #### Building an RPM package for Tizen
 Creating an RPM involves some additional work due to the way `gbs` works: it expects a single git repository with all files for it to run `git archive`. Crosswalk, on the other hand, contains several independent git and Subversion repositories in the same directory tree.
