@@ -118,3 +118,6 @@ dnsUseGethostbyname = yes
 0.0.0.0 any 10.7.211.16 1080
 ```
 1. `sudo $HOME/srelay/srelay-0.4.8b5/srelay -a n -f -c $HOME/srelay/srelay.conf`
+
+### Setup/Start Github Worker for Trybot ###
+1. https://github.com/otcshare/crosswalk/wiki/trybot#setup
