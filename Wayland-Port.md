@@ -18,10 +18,6 @@ All tasks should be coordinated with Tiago Vignatti and Kalyan Kondapally.
   * cursors changes are not handled at the moment
   * task estimation: a few days
 
-* port Chrome browser:
-  * should be fairly straightforward to be honest but priority is low in face of Crosswalk.
-  * task estimation:  1 or 2 weeks.
-
 
 # Crosswalk tasks
 
