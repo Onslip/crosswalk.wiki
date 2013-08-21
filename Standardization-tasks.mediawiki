@@ -40,15 +40,15 @@ Clarify how the app lifecycle works, especially pausing/suspending. Perhaps add 
 
 For comparison with native, see [[iOS App States and Multitasking|http://developer.apple.com/library/ios/#documentation/iphone/conceptual/iphoneosprogrammingguide/ManagingYourApplicationsFlow/ManagingYourApplicationsFlow.html]]
 -->
-==== Privileged applications extensions (Anssi Kostiainen) ====
+==== Privileged applications extensions (Anssi) ====
 
 APIs that are not web-facing should be split into their own specification. Anssi [[proposed on the public-sysapps|http://lists.w3.org/Archives/Public/public-sysapps/2013Jun/0005.html]] to split ApplicationManagement interface and other parts of the Runtime spec relevant to privileged applications only into their own spec. Related to [[issue #4|https://github.com/sysapps/runtime/issues/4]] and [[issue #92|https://github.com/sysapps/runtime/issues/92]].
 
-==== Design principles (Anssi Kostiainen) ====
+==== Design principles (Anssi) ====
 
 We need to clarify design principles, scope, use cases, and make sure they align with our high-level goals. Anssi [[started discussion on public-sysapps|http://lists.w3.org/Archives/Public/public-sysapps/2013May/0142.html]]. Related to [[issue #43|https://github.com/sysapps/runtime/issues/43]], [[issue #95|https://github.com/sysapps/runtime/issues/95]], and [[issue #97|https://github.com/sysapps/runtime/issues/97]].
 
-==== Multiple window support (Hongbo Min) ==== 
+==== Multiple window support (Hongbo) ==== 
 
 This is closely related to the Application Lifecycle and Events proposal, and will likely be merged with it.
 
