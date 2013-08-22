@@ -23,6 +23,10 @@ All tasks should be coordinated with Tiago Vignatti and Kalyan Kondapally.
 
 All tasks should be coordinated with Caio, DS and Joone.
 
+* Port Crosswalk to Chromium TiT
+  * Ozone-Wayland and Chromium Aura Ozone are beind developed while you're reading this :)
+  * therefore, Crosswalk Chromium's should be ported to TiT before starting any work on porting it to Wayland.
+  * task estimation: ???
 
 
 # Tasks completed
