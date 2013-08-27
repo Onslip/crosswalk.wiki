@@ -31,7 +31,7 @@ adb push xwview-shell-command-line /data/local/tmp/xwview-shell-command-line
 ## Debug Java code with Eclipse
 * Import the project into Eclipse workspace:
 ```
-New -> Android -> Android Project from Existing Code -> point to XwalkCore project root($src/runtime/android/shell)
+New -> Android -> Android Project from Existing Code -> point to XwalkCore project root(src/xwalk/runtime/android/core_shell)
 ```
 * Add third party dependencies to project
 ```
