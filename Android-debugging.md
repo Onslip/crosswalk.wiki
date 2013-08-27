@@ -15,7 +15,7 @@ adb install -r out/Debug/apks/XWalkCoreShell.apk
 ```
 adb_gdb_xwalk_core_shell --verbose
 ```
-* To debug the renderer process, use:
+* [Deprecated] To debug the renderer process, use:
 ```
 adb_gdb_xwalk_core_shell --verbose --sandboxed=[0-6]
 ```
