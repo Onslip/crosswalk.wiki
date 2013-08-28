@@ -28,6 +28,10 @@ All tasks should be coordinated with Caio, DS and Joone.
   * therefore, Crosswalk Chromium's should be ported to TiT before starting any work on porting it to Wayland.
   * task estimation: ???
 
+* build Tizen packages of Xwalk
+  * It's a good practice to start building the whole infrastructure now
+  * Tizen IVI seems a nice target
+  * task estimation: simple ???
 
 # Tasks completed
 
