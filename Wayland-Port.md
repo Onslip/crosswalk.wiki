@@ -12,14 +12,7 @@ At the moment the otcshare/ozone-wayland repository is private to otcshare group
 
 All tasks should be coordinated with Tiago Vignatti and Kalyan Kondapally.
 
-* use command-buffer instead in-process whenever using 3D contexts:
-  * cross-process image transport should be implemented
-  * task estimation: 4 weeks.
-  * ONGOING: Kalyan.
-
-* Use headless Weston for testing units
-  * just like xvfb is being used now on X11 platform, we'd need a Weston for Wayland.
-  * task estimation: 2 weeks.
+  * https://github.com/otcshare/ozone-wayland/issues?state=open
 
 # Crosswalk tasks
 
