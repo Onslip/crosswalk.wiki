@@ -17,6 +17,7 @@ The Crosswalk project is aimed at producing a portable runtime for apps written 
 * [Chromium command line switches](http://peter.sh/experiments/chromium-command-line-switches/) (external link) could be useful for developers (e.g. ```--allow-file-access-from-files```)
 * [Experimental JS APIs](wiki/Experimental-APIs)
 * [Crosswalk Extensions](wiki/Crosswalk-Extensions)
+* [Remote Debug on Android] (wiki/Remote-Debug-on-Android)
 
 If you any question on how to use Crosswalk you can ask on IRC. On freenode.net, we hang out on the #crosswalk channel.
 
