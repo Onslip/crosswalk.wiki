@@ -6,5 +6,6 @@ The unix domain socket port in Android device is "org.xwalk.core.xwview.shell_de
 adb forward tcp:9222 localabstract:org.xwalk.core.xwview.shell_devtools_remote
 ```
 ### Use Chrome in Host to Remote Debug
+In Chrome desktop, connect to tcp port to remote debug, open "http://127.0.0.1:9222"
 
 
