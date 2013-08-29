@@ -13,6 +13,6 @@ e89ba100: 00000002 00000000 00010000 0001 01 29471 @org.xwalk.core.xwview.shell_
 ```
 
 ### Use Chrome in Host to Remote Debug
-In Chrome desktop, connect to tcp port to remote debug, open "http://127.0.0.1:9222"
+In host machine connected with device, launch Chrome desktop, open "http://127.0.0.1:9222", or open "chrome://inspect" (requires >Chrome V28)
 
 
