@@ -1,0 +1,3 @@
+## Remote Debug of XWalk Core Shell on Android
+XWalkCoreShell enables remote debug by default. The unix domain socket port in Android device is "org.xwalk.core.xwview.shell_devtools_remote"
+
