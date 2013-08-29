@@ -15,6 +15,9 @@ e89ba100: 00000002 00000000 00010000 0001 01 29471 @org.xwalk.core.xwview.shell_
 ### Use Chrome in Host to Remote Debug
 In host machine connected with device, launch Chrome desktop, open "http://127.0.0.1:9222", or open "chrome://inspect" (requires Chrome version>28)
 
+## Remote Debug of Self Packaged App on Android
+TBD
+
 ## Reference
 http://powerbuilder.sh.intel.com/projects/wrtonandroid/wiki/cameo/remote-debugging-enabling
 https://developers.google.com/chrome-developer-tools/docs/remote-debugging
