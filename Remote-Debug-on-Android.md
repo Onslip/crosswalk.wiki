@@ -19,5 +19,5 @@ In host machine connected with device, launch Chrome desktop, open "http://127.0
 TBD
 
 ## Reference
-http://powerbuilder.sh.intel.com/projects/wrtonandroid/wiki/cameo/remote-debugging-enabling
-https://developers.google.com/chrome-developer-tools/docs/remote-debugging
+* http://powerbuilder.sh.intel.com/projects/wrtonandroid/wiki/cameo/remote-debugging-enabling
+* https://developers.google.com/chrome-developer-tools/docs/remote-debugging
