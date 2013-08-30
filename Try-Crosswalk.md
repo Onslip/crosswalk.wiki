@@ -27,6 +27,7 @@ You should see a native app window that renders the `www.google.com` page. Refer
 1. Push the RPM' package to the device: `sdb push [crosswalk].rpm /tmp`
 1. Install the extensions RPM into the device: `sdb shell` and, in the device, `pkgcmd -i -t rpm -p /tmp/[crosswalk].rpm -q`.
 1. From there, you can launch: `xwalk http://www.google.com`
+1. You will push the xwalk icon on home screen to launch xwalk later. (It works in progress.)
 
 ### Package Your Web App  
 Given a web app written in HTML5 and Javascript with an `index.html` entry page, this binary allows you to package it into a native app installer.
