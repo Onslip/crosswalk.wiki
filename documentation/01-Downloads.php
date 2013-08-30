@@ -28,7 +28,7 @@ This is a Canary build of Crosswalk. Canary builds are intended for active Cross
 </ul>
 
 <p>This package provides a Canary build of Crosswalk version 1.28.2.0,
-tagged as 1.28.2.0 from the master tree on http://github.com/otcshare/crosswalk.</p>
+tagged as 1.28.2.0 from the master tree on http://github.com/crosswalk-project/crosswalk.</p>
 
 <p>This version of Crosswalk is based on the Chromium content module from
 upstream version:</p>

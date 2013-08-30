@@ -2,7 +2,7 @@ This tool is for developers who need to distribute their applications along with
 ## How to install:
 Download all the files in the following URL put them into a folder:
 
-   https://github.com/otcshare/crosswalk/tree/master/tools/packaging/bootstrapped
+   https://github.com/crosswalk-project/crosswalk/tree/master/tools/packaging/bootstrapped
 
 ## How to use:
 For Windows, run "create_windows_installer.bat --help" to see the usage of the tool.<br>

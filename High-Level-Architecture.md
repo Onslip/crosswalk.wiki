@@ -3,7 +3,7 @@
 The below diagram shows the high-level architecture of Crosswalk and its developer offerings.
 
 
-![Diagram](https://raw.github.com/otcshare/crosswalk/master/wiki/images/architecture_crosswalk.png?login=darktears&token=ee4699fc47b4a52a0e0de023ee830c59)
+![Diagram](https://raw.github.com/crosswalk-project/crosswalk/master/wiki/images/architecture_crosswalk.png?login=darktears&token=ee4699fc47b4a52a0e0de023ee830c59)
 
 ## Developer Offering
 

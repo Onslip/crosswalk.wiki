@@ -41,14 +41,14 @@ _DEPS.crosswalk_ is like:
 chromium_version = 'Trunk'
 chromium_crosswalk_point = '45a733d6ac45650d9ddc019ade3c7dbd3b91a816'
 deps_crosswalk = {
-  'src': 'ssh://github.com/otcshare/chromium-crosswalk.git@%s' % chromium_crosswalk_point,
+  'src': 'ssh://github.com/crosswalk-project/chromium-crosswalk.git@%s' % chromium_crosswalk_point,
   'src/third_party/WebKit/Tools/DumpRenderTree': None
 }
 ```
 _DEPS.crosswalk_ is the one that keeps all Crosswalk’s dependency information. There will be a python script in Crosswalk which will take this _DEPS.crosswalk_ as input and generate a new _.gclient-crosswalk_ file for chromium. Then the python script will invoke gclient sync upon it. The _.gclient-crosswalk_ file will be like:
 ```
 solutions = [{
-  'url': 'ssh://github.com/otcshare/chromium-crosswalk.git@45a733d6ac45650d9ddc019ade3c7dbd3b91a816',
+  'url': 'ssh://github.com/crosswalk-project/chromium-crosswalk.git@45a733d6ac45650d9ddc019ade3c7dbd3b91a816',
   'name': 'src',
   'deps_file': '.DEPS.git',
   'custom_deps': {

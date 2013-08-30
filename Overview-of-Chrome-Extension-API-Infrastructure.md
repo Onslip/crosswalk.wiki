@@ -4,7 +4,7 @@ The Chrome extension API is based on a different mechanism from Blink/WebKit API
 
 The UML diagram illustrates the main classes that are referred to Chrome Extension API implementation.
 
-![Chrome extension API Infrastructure](https://raw.github.com/otcshare/crosswalk/master/wiki/images/chrome_extension_api_infrastructure.png?login=cmarcelo&token=204b8e4407efaf01d4efc5c14ff859e8)
+![Chrome extension API Infrastructure](https://raw.github.com/crosswalk-project/crosswalk/master/wiki/images/chrome_extension_api_infrastructure.png?login=cmarcelo&token=204b8e4407efaf01d4efc5c14ff859e8)
 
 * ChromeContentRendererClient.
 
@@ -62,10 +62,10 @@ The UML diagram illustrates the main classes that are referred to Chrome Extensi
 
 This sequence diagram below shows the main steps of API binding.
 
-![Chrome extension API Binding](https://raw.github.com/otcshare/crosswalk/master/wiki/images/chrome_extension_api_binding.png?login=cmarcelo&token=1cb554e5b6c0bea9bbc863622fef72ff)
+![Chrome extension API Binding](https://raw.github.com/crosswalk-project/crosswalk/master/wiki/images/chrome_extension_api_binding.png?login=cmarcelo&token=1cb554e5b6c0bea9bbc863622fef72ff)
 
 ### API Handling
 
 This sequence diagram below shows the main steps of API handling.
 
-![Chrome extension API Handling](https://raw.github.com/otcshare/crosswalk/master/wiki/images/chrome_extension_api_handling.png?login=cmarcelo&token=f78f6bb2a758c025bc18dd6dcc4a5ed2)
+![Chrome extension API Handling](https://raw.github.com/crosswalk-project/crosswalk/master/wiki/images/chrome_extension_api_handling.png?login=cmarcelo&token=f78f6bb2a758c025bc18dd6dcc4a5ed2)

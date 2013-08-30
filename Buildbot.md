@@ -120,4 +120,4 @@ dnsUseGethostbyname = yes
 1. `sudo $HOME/srelay/srelay-0.4.8b5/srelay -a n -f -c $HOME/srelay/srelay.conf`
 
 ### Setup/Start Github Worker for Trybot ###
-1. https://github.com/otcshare/crosswalk/wiki/trybot#setup
+1. https://github.com/crosswalk-project/crosswalk/wiki/trybot#setup

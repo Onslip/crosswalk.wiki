@@ -6,7 +6,7 @@ _If you are a C/C++ developer and want to develop your own runtime built with Cr
 
 You can download the pre-built binaries that are packaged into a .zip file (~30M) from:
 
-https://github.com/otcshare/crosswalk/releases
+https://github.com/crosswalk-project/crosswalk/releases
 
 On Windows, the zip package contains:
  * Crosswalk launcher - xwalk.exe (~33M)
@@ -32,7 +32,7 @@ You should see a native app window that renders the `www.google.com` page. Refer
 ### Package Your Web App  
 Given a web app written in HTML5 and Javascript with an `index.html` entry page, this binary allows you to package it into a native app installer.
 
-You can also pack a manifest.json file with your application. Reference [Crosswalk manifest](https://github.com/otcshare/crosswalk/wiki/Crosswalk-manifest) to see how to write a manifest file.
+You can also pack a manifest.json file with your application. Reference [Crosswalk manifest](https://github.com/crosswalk-project/crosswalk/wiki/Crosswalk-manifest) to see how to write a manifest file.
 
 #### For Windows Installer
 The `create_windows_installer.bat` contained in the Crosswalk binaries is used to package a web app into a native app installer. 

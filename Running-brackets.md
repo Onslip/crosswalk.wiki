@@ -22,7 +22,7 @@ Currently Brackets with Crosswalk works only on Linux. We'll need three separate
 
 1. `cd ~/dev`
 
-1. `git clone git@github.com:otcshare/brackets-crosswalk.git`
+1. `git clone git@github.com:crosswalk-project/brackets-crosswalk.git`
 
 1. `cd brackets-crosswalk`
 

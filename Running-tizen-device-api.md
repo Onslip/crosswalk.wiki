@@ -1,4 +1,4 @@
-Currently [Tizen Device API](https://developer.tizen.org/help/topic/org.tizen.web.device.apireference/index.html) with Crosswalk works only on Linux. The implementation is under heavy developed, please track https://github.com/otcshare/tizen-extensions-crosswalk/wiki/APIs for latest status.
+Currently [Tizen Device API](https://developer.tizen.org/help/topic/org.tizen.web.device.apireference/index.html) with Crosswalk works only on Linux. The implementation is under heavy developed, please track https://github.com/crosswalk-project/tizen-extensions-crosswalk/wiki/APIs for latest status.
 
 ### How to Build
 
@@ -6,7 +6,7 @@ Currently [Tizen Device API](https://developer.tizen.org/help/topic/org.tizen.we
 
 1. `cd ~/dev`
 
-1. `git clone git@github.com:otcshare/tizen-extensions-crosswalk.git`
+1. `git clone git@github.com:crosswalk-project/tizen-extensions-crosswalk.git`
 
 1. `cd tizen-extensions-crosswalk`
 
@@ -22,4 +22,4 @@ Currently [Tizen Device API](https://developer.tizen.org/help/topic/org.tizen.we
 
 ### BKMs
 #### Remote debugging
-1. `./run.sh --remote-debugging-port=9222` then follow https://github.com/otcshare/crosswalk/wiki/Try-Crosswalk#debug-your-web-app
+1. `./run.sh --remote-debugging-port=9222` then follow https://github.com/crosswalk-project/crosswalk/wiki/Try-Crosswalk#debug-your-web-app
