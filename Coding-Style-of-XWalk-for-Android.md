@@ -1,7 +1,9 @@
 ## General Coding Style
 In genral, we follow the Chromium coding style: http://www.chromium.org/developers/coding-style, and there are some basic rules:
- * Never use TAB, use spaces instead of TAB
- * Do not leave spaces and the end of line
+ * NEVER use TAB, use spaces instead of TAB
+ * Do NOT leave spaces and the end of line
+ * Do NOT leave blank lines and the end of file
+ * Be careful with License headers
 
 ## Coding Style of C++ 
 For C++ Coding style, we basically follow Google C++ Style Guide:
