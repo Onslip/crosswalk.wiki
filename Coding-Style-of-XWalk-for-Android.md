@@ -15,3 +15,5 @@ For Java Code, we follow the Android Open Source style guide
 ## Code Style of Python
 Python code should follow PEP-8, except that Chromium uses two-space indentation instead of four-space indentation, and it uses MixedCase for method names and function names instead of lower_case_with_underscores.  PEP-8 guide:
  * http://www.python.org/dev/peps/pep-0008/
+ * Two-space indentation instead of four-space indentation
+ * Uses MixedCase for method names and function names instead of lower_case_with_underscores
