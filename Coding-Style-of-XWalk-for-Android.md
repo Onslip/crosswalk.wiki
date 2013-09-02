@@ -7,13 +7,17 @@ In genral, we follow the Chromium coding style: http://www.chromium.org/develope
 For C++ Coding style, we basically follow Google C++ Style Guide:
  * http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml 
 
-## Code Style of Java
+## Coding Style of Java
 For Java Code, we follow the Android Open Source style guide 
  * http://source.android.com/source/code-style.html
  * http://www.chromium.org/developers/coding-style/java
 
-## Code Style of Python
+## Coding Style of Python
 Python code should follow PEP-8, except that Chromium uses two-space indentation instead of four-space indentation, and it uses MixedCase for method names and function names instead of lower_case_with_underscores.  PEP-8 guide:
  * http://www.python.org/dev/peps/pep-0008/
  * Two-space indentation instead of four-space indentation
  * Uses MixedCase for method names and function names instead of lower_case_with_underscores
+
+## Coding Style of HTML/JavaScript/CSS
+For Web resources, we follow Chromium's "Web Development Style Guide":
+ * http://www.chromium.org/developers/web-development-style-guide
