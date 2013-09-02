@@ -27,6 +27,8 @@ In addition, make sure that any new source code and script files you introduce c
 
 ## Code Style Guidelines
 Patches must comply with the code style guidelines. Your patch will be automatically checked for style compliance when you upload it to the bug tracker.
+### Code Style Guide for Android
+  * https://github.com/crosswalk-project/crosswalk/wiki/Coding-Style-of-XWalk-for-Android
 
 ## Regression tests
 We have buildbots on http://wrt-build.sh.intel.com/buildbot/waterfall. They run the unit tests and the browser tests. You are responsible to keep the tree green. If the tree is red because one of your patch, it may be that your commit will be reverted if the other contributors can't reach you or can't fix themselves the problem.
