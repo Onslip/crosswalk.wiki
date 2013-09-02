@@ -2,7 +2,7 @@ Crosswalk currently follows the manifest format used by [Chromium packaged appli
 
 However, many of the features are not yet supported in Crosswalk
 
-As of crosswalk-1.28.1.0, crosswalk does not support background event page in this release.
+As of crosswalk-1.29.1.0, crosswalk does not support background event page in this release.
 
 Currently the required manifest fields are:
 * **name**: A short, plain text string that identifies the application. No i18n for this field support yet. 
