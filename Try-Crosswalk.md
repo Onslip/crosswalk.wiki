@@ -42,7 +42,7 @@ In this example, we were installing onto an HTC One X.
 
 You will need to install [adb](http://developer.android.com/tools/help/adb.html) first and connect your device to your development machine using it.
 
-Once you've done this, push the xwalk binary to the device (here we're assuming the *xwalk-android.zip* file was downloaded to the *~/Downloads* directory on a Linux machine, host$):
+Once you've done this, install the xwalk binary on the device (here we're assuming the *xwalk-android.zip* file is the *~/Downloads* directory on a Linux machine):
 
     host$ cd ~/Downloads
     host$ mkdir xwalk; cd xwalk
