@@ -40,7 +40,7 @@ You should see a native app window that renders the `www.google.com` page. Refer
 
 In this example, we were installing onto an HTC One X.
 
-You will need to install [adb](http://developer.android.com/tools/help/adb.html) first and connect your device to your development machine using it.
+You will need to install [adb](http://developer.android.com/tools/help/adb.html), and use it to connect your device to your development machine.
 
 Once you've done that:
 
