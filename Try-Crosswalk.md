@@ -63,13 +63,9 @@ Once you've done that, follow these steps to install crosswalk. (In this example
 
     http://google.com/
 
-    or the location of an app unpacked on the device.
+    or the location of an app unpacked on the device, e.g.
 
-<!--
-e.g. if you have a web app copied to the *calculator* folder on the device's sd card:
-
-    file:///sdcard/calculator/index.html
--->
+    file:///tmp/myapp/index.html
 
 #### On Tizen 2.1
 
