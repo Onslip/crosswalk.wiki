@@ -2,13 +2,18 @@ Crosswalk is not ready for production application development, but if you'd like
 
 _If you are a C/C++ developer and want to develop your own runtime built with Crosswalk, reference [Crosswalk Build Instructions](Build-Crosswalk) for instructions on how to build your own binary._
 
-### Get Crosswalk Binary
+### <a name="Get Crosswalk"></a>Get Crosswalk
 
 You can download the pre-built binaries that are packaged into a .zip file (~30M) from:
 
 https://github.com/crosswalk-project/crosswalk/releases
 
+### Install Crosswalk
+
+#### On Windows
+
 On Windows, the zip package contains:
+
  * Crosswalk launcher - xwalk.exe (~33M)
  * Crosswalk packaged resources - xwalk.pak (~5M)
  * Unicode and i18n support library - icudt.dll (~9M)
@@ -21,8 +26,12 @@ For a quick 'smoke test', unzip the file into a directory and try to run:
 
 You should see a native app window that renders the `www.google.com` page. Reference [Crosswalk Command Line Options](Crosswalk-Command-Line-Options) to see which options are provided by this early binary.
 
-### Install Crosswalk
-#### For Tizen
+#### On Linux
+
+Download the binary for your platform from the URL in <a href="#Get Crosswalk">Get Crosswalk</a>.
+
+#### On Tizen 2.1
+
 1. Log into the device as root by default: `sdb root on`.
 1. Push the crosswalk RPM to the device: `sdb push [crosswalk].rpm /tmp`
 1. Push the crosswalk Tizen extensions RPM to the device: `sdb push [crosswalk extensions].rpm /tmp`
