@@ -59,7 +59,7 @@ Once it's running, give it a URI to run by entering it into the address bar at t
 
     http://google.com/
 
-or the location of an app unpacked on the device<!-- (see the following section)-->.
+or the location of an app unpacked on the device.
 
 <!--
 e.g. if you have a web app copied to the *calculator* folder on the device's sd card:
