@@ -42,7 +42,11 @@ In this example, we were installing onto an HTC One X.
 
 You will need to install [adb](http://developer.android.com/tools/help/adb.html) first and connect your device to your development machine using it.
 
-Once you've done this, install the xwalk binary on the device (here we're assuming the *xwalk-android.zip* file is the *~/Downloads* directory on a Linux machine):
+Once you've done that:
+
+1. Download the binary for Android from the URL in <a href="#Get Crosswalk">Get Crosswalk</a>.
+
+1. Install the xwalk binary on the device (here we're assuming the *xwalk-android.zip* file is the *~/Downloads* directory on a Linux machine):
 
     host$ cd ~/Downloads
     host$ mkdir xwalk; cd xwalk
@@ -53,9 +57,9 @@ Once you've done this, install the xwalk binary on the device (here we're assumi
         pkg: /data/local/tmp/XWalkCoreShell.apk
     Success
 
-Finally, go to the application list and locate the `XWalkCoreShell` app. Click on it to run it.
+1. Go to the application list and locate the `XWalkCoreShell` app. Click on it to run it.
 
-Once it's running, give it a URI to run by entering it into the address bar at the top of the application. This can either be an absolute URL, e.g.
+1. Once it's running, give it a URI to run by entering it into the address bar at the top of the application. This can either be an absolute URL, e.g.
 
     http://google.com/
 
