@@ -48,14 +48,16 @@ Once you've done that:
 
 1. Install the xwalk binary on the device (here we're assuming the *xwalk-android.zip* file is the *~/Downloads* directory on a Linux machine):
 
-    host$ cd ~/Downloads
-    host$ mkdir xwalk; cd xwalk
-    host$ unzip ../xwalk-android.zip
-    host$ adb shell ‘pm set-install-location 2’
-    host$ adb install xwalk-android/apks/XWalkCoreShell.apk
-        629 KB/s (18634788 bytes in 28.899s)
-        pkg: /data/local/tmp/XWalkCoreShell.apk
-    Success
+```
+host$ cd ~/Downloads
+host$ mkdir xwalk; cd xwalk
+host$ unzip ../xwalk-android.zip
+host$ adb shell ‘pm set-install-location 2’
+host$ adb install xwalk-android/apks/XWalkCoreShell.apk
+    629 KB/s (18634788 bytes in 28.899s)
+    pkg: /data/local/tmp/XWalkCoreShell.apk
+Success
+```
 
 1. Go to the application list and locate the `XWalkCoreShell` app. Click on it to run it.
 
