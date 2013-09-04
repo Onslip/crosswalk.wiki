@@ -24,8 +24,9 @@ You should see a native app window that renders the `www.google.com` page. Refer
 ### Install Crosswalk
 #### For Tizen
 1. Log into the device as root by default: `sdb root on`.
-1. Push the RPM' package to the device: `sdb push [crosswalk].rpm /tmp`
-1. Install the extensions RPM onto the device: `sdb shell` and, in the device, `pkgcmd -i -t rpm -p /tmp/[crosswalk].rpm -q`.
+1. Push the crosswalk RPM to the device: `sdb push [crosswalk].rpm /tmp`
+1. Push the crosswalk Tizen extensions RPM to the device: `sdb push [crosswalk extensions].rpm /tmp`
+1. Install the RPMs on the device: `sdb shell` then `rpm -i /tmp/[crosswalk].rpm /tmp/[crosswalk extensions].rpm`.
 1. From there, you can launch: `xwalk http://www.google.com`
 1. You will be able to create an xwalk icon on the home screen (to launch xwalk) later. (It is a 'work in progress'.)
 
