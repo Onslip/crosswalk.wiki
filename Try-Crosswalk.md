@@ -57,7 +57,7 @@ Once you've done that, follow these steps to install crosswalk. (In this example
     Success
     </pre>
 
-1.  Go to the application list and locate the `XWalkCoreShell` app. Click on it to run it.
+1.  Go to the application list and locate the `XWalkCoreShell` app. Run it.
 
 1.  Once it's running, give it a URI to run by entering it into the address bar at the top of the application. This can either be an absolute URL, e.g.
 
