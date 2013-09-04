@@ -19,7 +19,7 @@ Finally, a developer can enable proprietary codecs in a Crosswalk build. When an
 
 Follow the steps below to get the codecs for a Crosswalk binary release:
 
- 1. Download the appropriate upstream Chromium build. For example, for current Crosswalk release, fetch the [chrome-win32.zip](https://commondatastorage.googleapis.com/chromium-browser-snapshots/Win/196631/chrome-win32.zip) on Windows or the [chrome-linux.zip](https://commondatastorage.googleapis.com/chromium-browser-snapshots/Linux/196631/chrome-linux.zip) on Linux.
+ 1. Download the appropriate upstream Chromium build. For example, for current Crosswalk release, fetch [chrome-win32.zip](https://commondatastorage.googleapis.com/chromium-browser-snapshots/Win/196631/chrome-win32.zip) for Windows or [chrome-linux.zip](https://commondatastorage.googleapis.com/chromium-browser-snapshots/Linux/196631/chrome-linux.zip) for Linux.
  2. Unzip and copy the <em>ffmpegsumo.dll</em> or <em>libffmpegsumo.so</em> file to the directory which contains the <em>xwalk</em> executable.
  3. Relaunch <em>xwalk</em> and multimedia will work.
 
