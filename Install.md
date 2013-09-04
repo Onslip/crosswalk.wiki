@@ -1,13 +1,11 @@
 Just some notes at this point - somewhat wondering around in the dark (on an HTC One X) :
 
 ```
-host$ adb shell
-target$ mkdir sdcard/developer
-target$ exit
-$ adb push build/app /sdcard/developer/calculator
+host$ adb shell 'mkdir sdcard/developer'
+host$ adb push build/app /sdcard/developer/calculator
 
-now to get the xwalk binary on there…
-host$ cd Downloads
+now to get the xwalk binary on there…assuming the zip was downloaded to ~/Downloads
+host$ cd ~/Downloads
 host$ mkdir xwalk; cd xwalk
 host$ unzip ../xwalk-android.zip
 host$ adb shell ‘pm set-install-location 2’
