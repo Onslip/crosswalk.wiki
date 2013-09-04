@@ -1,4 +1,4 @@
-Just some notes at this point - somewhat wondering around in the dark :
+Just some notes at this point - somewhat wondering around in the dark (on an HTC One X) :
 
 ```
 host$ adb shell
@@ -19,4 +19,4 @@ host]$ adb install xwalk-android/apks/XWalkCoreShell.apk
 Success
 ```
 
-How to actually run the app so it launches on /sdcard/developer/calculator/index.html?
+Then go to the application list and locate the 'XWalkCoreShell' app, and type in file:///sdcard/developer/calculator/index.html into the URL field at the top.
