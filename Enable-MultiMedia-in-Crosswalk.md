@@ -13,7 +13,7 @@ While free codecs are included with Crosswalk binary downloads, the instructions
 
 We also provide instructions for developers who want to build the free codecs manually.
 
-Finally, a developer can enable proprietary codecs in a Crosswalk build. When such a xwalk is run, the end user must then accept the EULAs for those third-party codecs. Instructions on how to create such a build are given below.
+Finally, a developer can enable proprietary codecs in a Crosswalk build. When an xwalk binary with these codecs is started, the end user must accept the EULAs for those third-party codecs before xwalk will run. Instructions on how to create such a build are given below.
 
 ### Downloading free codecs
 
