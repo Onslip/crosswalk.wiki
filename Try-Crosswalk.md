@@ -28,7 +28,13 @@ You should see a native app window that renders the `www.google.com` page. Refer
 
 #### On Linux
 
-Download the binary for your platform from the URL in <a href="#Get Crosswalk">Get Crosswalk</a>.
+1. Download the binary for your platform from the URL in <a href="#Get Crosswalk">Get Crosswalk</a>.
+
+1. Unpack the zip file.
+
+1. Move to the unzipped directory: `cd xwalk-linux`
+
+1. Smoke test with a known URL, e.g. `./xwalk http://google.com/`
 
 #### On Tizen 2.1
 
