@@ -3,8 +3,6 @@ Just some notes at this point - somewhat wondering around in the dark (on an HTC
 ```
 host$ adb shell
 target$ mkdir sdcard/developer
-target$ mkdir sdcard/developer/calculator
-target$ mkdir sdcard/developer/xwalk
 target$ exit
 $ adb push build/app /sdcard/developer/calculator
 
