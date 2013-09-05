@@ -62,7 +62,7 @@ Generate Crosswalk projects, execute
      export GYP_GENERATORS='ninja'
      xwalk_android_gyp
 
-To build xwalk core and runtime shell(for developer testing purpose), execute:
+To build xwalk core and runtime shell(for developer testing purpose, not used by public), execute:
 
     ninja -C out/Release xwalk_core_shell_apk xwalk_runtime_shell_apk
 
