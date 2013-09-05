@@ -55,7 +55,7 @@ Optionally, to build the tests, execute:
 #### Build Instructions for Android
 Install the dependency of building crosswalk on Ubuntu machine
 
-    ./build/install-build-deps-android.sh
+    sudo ./build/install-build-deps-android.sh
 
 Setup environment for Android build for IA platform(Change x86 to arm for ARM build)
 
