@@ -51,21 +51,28 @@ Once you've done that, follow these steps to install crosswalk. (In this example
     host$ mkdir xwalk; cd xwalk
     host$ unzip ../xwalk-android.zip
     host$ adb shell ‘pm set-install-location 2’
-    host$ adb install xwalk-android/apks/XWalkCoreShell.apk
-        629 KB/s (18634788 bytes in 28.899s)
-        pkg: /data/local/tmp/XWalkCoreShell.apk
-    Success
+    host$ adb install -r xwalk-android/apks/XWalkRuntimeLib.apk
     </pre>
 
-1.  Go to the application list and locate the `XWalkCoreShell` app. Run it.
+1.  Install the sample application and run it.
+    <pre>
+    host$ adb install -r xwalk-android/apks/XWalkAppTemplate.apk
+    </pre>
+    Go to the application list and locate the 'XWalkAppTemplate' icon.
 
-1.  Once it's running, give it a URI to run by entering it into the address bar at the top of the application. This can either be an absolute URL, e.g.
-
-    http://google.com/
-
-    or the location of an app unpacked on the device, e.g.
-
-    file:///tmp/myapp/index.html
+1.  Package web apps with Crosswalk
+    <pre>
+    host$ tar xzvf xwalk_app_template.tar.gz
+    host$ cd xwalk_app_template
+    </pre>
+Package a local web app. Below is the example for packaging a local web app(Suppose that all files should be in /home/abc/dist and the main entry HTML file is /home/abc/dist/src/index.html):
+    <pre>
+    host$ python make_apk.py --package=org.xwalk.book --name=AbcBook --app-root=/home/abc/dist --app-local-path=src/index.html
+    </pre>
+Package a host web app, e.g. a web page on a remote web site. Below is one example to package a host web app:
+    <pre>
+    host$ python make_apk.py --package=com.example.app --name=Test1 --app-url=http://www.intel.com
+    </pre>
 
 #### On Tizen 2.1
 
