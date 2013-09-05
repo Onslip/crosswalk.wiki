@@ -67,7 +67,7 @@ Once you've done that, follow these steps to install crosswalk. (In this example
     </pre>
 Package a local web app. Below is the example for packaging a local web app(Suppose that all files should be in /home/abc/dist and the main entry HTML file is /home/abc/dist/src/index.html):
     <pre>
-    host$ python make_apk.py --package=org.xwalk.book --name=AbcBook --app-root=/home/abc/dist --app-local-path=src/index.html
+    host$ python make_apk.py --package=com.abc.app --name=ABC --app-root=/home/abc/dist --app-local-path=src/index.html
     </pre>
 Package a host web app, e.g. a web page on a remote web site. Below is one example to package a host web app:
     <pre>
