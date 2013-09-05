@@ -73,6 +73,10 @@ Package a host web app, e.g. a web page on a remote web site. Below is one examp
     <pre>
     host$ python make_apk.py --package=com.example.app --name=Test1 --app-url=http://www.intel.com
     </pre>
+Install the packaged APKs on your device and do tests:
+    <pre>
+    host$ adb install -r ABC.apk Test1.apk
+    </pre>
 
 #### On Tizen 2.1
 
