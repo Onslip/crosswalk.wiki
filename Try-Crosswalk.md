@@ -71,30 +71,34 @@ The make_apk.py helps you package web apps into Android APKs. Here is the help i
 Usage: make_apk.py [options]
 
 Options:
--h, --help            show this help message and exit
---package=PACKAGE     The package name. Such as:
-                      --package=com.example.YourPackage
---name=NAME           The apk name. Such as: --name=YourApplicationName
---icon=ICON           The path of icon. Such as:
-                      --icon=/path/to/your/customized/icon
---app-url=APP_URL     The url of application. This flag allows to package
-                      website as apk. Such as: --app-url=http://www.intel.com
---app-root=APP_ROOT   The root path of the web app. This flag allows to
-                      package local web app as apk. Such as: 
-                      --app-root=/root/path/of/the/web/app
---app-local-path=APP_LOCAL_PATH
-                      The reletive path of entry file based on |app_root|.
-                      This flag should work with "--app-root" together. Such
-                      as: --app-local-path=/reletive/path/of/entry/file
---keystore-path=KEYSTORE_PATH
-                      The path of the developer keystore, Such as:
-                      --keystore-path=/path/to/your/developer/keystore
---keystore-alias=KEYSTORE_ALIAS
-                      The alias name of keystore, Such as: 
-                      --keystore-alias=alias_name
---keystore-passcode=KEYSTORE_PASSCODE
-                      The passcode of keystore, Such as: --keystore-passcode=code
--f, --fullscreen      Make application fullscreen.
+  -h, --help            show this help message and exit
+  --package=PACKAGE     The package name. Such as:
+                        --package=com.example.YourPackage
+  --name=NAME           The apk name. Such as: --name=YourApplicationName
+  --icon=ICON           The path of icon. Such as:
+                        --icon=/path/to/your/customized/icon
+  --app-url=APP_URL     The url of application. This flag allows to package
+                        website as apk. Such as: --app-
+                        url=http://www.intel.com
+  --app-root=APP_ROOT   The root path of the web app. This flag allows to
+                        package local web app as apk. Such as: --app-
+                        root=/root/path/of/the/web/app
+  --app-local-path=APP_LOCAL_PATH
+                        The reletive path of entry file based on |app_root|.
+                        This flag should work with "--app-root" together. Such
+                        as: --app-local-path=/reletive/path/of/entry/file
+  --keystore-path=KEYSTORE_PATH
+                        The path of the developer keystore, Such as:
+                        --keystore-path=/path/to/your/developer/keystore
+  --keystore-alias=KEYSTORE_ALIAS
+                        The alias name of keystore, Such as: --keystore-
+                        alias=alias_name
+  --keystore-passcode=KEYSTORE_PASSCODE
+                        The passcode of keystore, Such as: --keystore-
+                        passcode=code
+  --enable-remote-debugging
+                        Enable remote debugging.
+  -f, --fullscreen      Make application fullscreen.
 ```
 
 Package a local web app. Below is the example for packaging a local web app(Suppose that all files should be in /home/abc/dist and the main entry HTML file is /home/abc/dist/src/index.html):
