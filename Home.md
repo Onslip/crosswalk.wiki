@@ -14,7 +14,7 @@ The Crosswalk project is aimed at producing a portable runtime for apps written 
 
 * [Try Crosswalk](wiki/Try-Crosswalk)
 * [Crosswalk Command Line Options](wiki/Crosswalk-Command-Line-Options)
-* [Chromium command line switches](http://peter.sh/experiments/chromium-command-line-switches/) (external link) could be useful for developers (e.g. ```--allow-file-access-from-files```)
+* [Chromium command line switches](http://peter.sh/experiments/chromium-command-line-switches/) (external link) (some are especially useful, e.g. ```--allow-file-access-from-files```)
 * [Experimental JS APIs](wiki/Experimental-APIs)
 * [Crosswalk Extensions](wiki/Crosswalk-Extensions)
 * [Remote Debug on Android] (wiki/Remote-Debug-on-Android)
