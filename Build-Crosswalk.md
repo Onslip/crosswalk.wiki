@@ -53,6 +53,10 @@ Optionally, to build the tests, execute:
     ninja -C out/Release xwalk_browsertest
 
 #### Build Instructions for Android
+Install the dependency of building crosswalk on Ubuntu machine
+
+    ./build/install-build-deps-android.sh
+
 Setup environment for Android build for IA platform(Change x86 to arm for ARM build)
 
     . xwalk/build/android/envsetup.sh --target-arch=x86
