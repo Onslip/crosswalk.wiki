@@ -1,7 +1,7 @@
-Prerequisites
+Prerequisites:
 * Tizen 2.1 chroot environment with crosswalk sources.
 * gdb is installed under chroot and gdbserver installed to device.
-* root mode is enabled with sdb (sdb root on)
+* root mode is enabled with sdb (`sdb root on`)
 
 1. Build debug version of xwalk under chroot environment. E.g., from the crosswalk-1.29.1.0 dir, run:
 ```
@@ -37,7 +37,7 @@ sdb push src/out/Debug/xwalk /home/developer/xwalk/
 sdb push src/out/Debug/xwalk.pak /home/developer/xwalk/
 sdb push src/out/Debug/libffmpegsumo.so /home/developer/xwalk/
 ```
-4. Setup port forwarding with sdb ( sdb forward tcp:1234 tcp:5678 )
+4. Setup port forwarding with sdb (`sdb forward tcp:1234 tcp:5678`)
 
 5. Start gdb server on device
 ```
