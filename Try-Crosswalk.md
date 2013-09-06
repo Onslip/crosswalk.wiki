@@ -44,23 +44,24 @@ Once you've done that, follow these steps to install crosswalk. (In this example
 
 1.  Download the binary for Android from the URL in <a href="#Get Crosswalk">Get Crosswalk</a>.
 
-1.  Install the xwalk binary on the device (here we're assuming the *xwalk-android.zip* file is in the *~/Downloads* directory on a Linux machine):
+1.  Install the xwalk runtime library on the device (here we're assuming the *xwalk-android.zip* file is in the *~/Downloads* directory on a Linux machine):
 
     <pre>
     host$ cd ~/Downloads
-    host$ mkdir xwalk; cd xwalk
-    host$ unzip ../xwalk-android.zip
+    host$ unzip xwalk-android.zip
     host$ adb shell ‘pm set-install-location 2’
     host$ adb install -r xwalk-android/apks/XWalkRuntimeLib.apk
     </pre>
 
 1.  Install the sample application and run it.
+
     <pre>
     host$ adb install -r xwalk-android/apks/XWalkAppTemplate.apk
     </pre>
-    Go to the application list and locate the 'XWalkAppTemplate' icon.
 
-To package web apps with Crosswalk, first unpack the Crosswalk app template:
+    On the device, go to the application list and locate the 'XWalkAppTemplate' icon.
+
+To package your own web app, first unpack the Crosswalk app template (inside the unpacked xwalk-android directory):
 
     <pre>
     host$ tar xzvf xwalk_app_template.tar.gz
