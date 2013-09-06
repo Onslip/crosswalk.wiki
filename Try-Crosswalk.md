@@ -61,7 +61,7 @@ Once you've done that, follow these steps to install crosswalk. (In this example
 
     On the device, go to the application list and locate the 'XWalkAppTemplate' icon.
 
-To package your own web app, first unpack the Crosswalk app template (inside the unpacked xwalk-android directory):
+To package your own web app, first unpack the Crosswalk app template (inside your xwalk-android directory):
 
     <pre>
     host$ tar xzvf xwalk_app_template.tar.gz
