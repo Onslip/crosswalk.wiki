@@ -1,1 +1,1 @@
-See https://github.com/crosswalk-project/crosswalk/wiki/Try-Crosswalk#on-android
+Moved to legacy/Install
