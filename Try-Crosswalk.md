@@ -57,7 +57,7 @@ Once you've done that, follow these steps to install crosswalk. (In this example
 
     On the device, go to the application list and locate the 'XWalkAppTemplate' icon.
 
-See the [[#Package Your Web App]] section below for details of how to package a web app + Crosswalk into an Android APK file.
+See the [Package Your Web App](#package-your-web-app) section below for details of how to package a web app + Crosswalk into an Android APK file.
 
 #### On Tizen 2.1
 
