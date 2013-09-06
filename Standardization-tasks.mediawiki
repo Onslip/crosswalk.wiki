@@ -4,7 +4,7 @@ The page shares its basic structure and boilerplate with [[Development-Tasks|Dev
 
 == Runtime and Security Model for Web Applications ==
 
-On a high-level, we would like to see the [[Runtime and Security Model for Web Applications|http://www.w3.org/2012/sysapps/runtime/]] (partially obsoleted as of 2013-09) spec to better consider and address non-mobile use cases e.g. desktop web browsers. We believe the current spec is too focused on mobile use cases. For example, parts of the spec (e.g. Application Lifecycle and Events) address issues relevant to web browsers and regular web apps too. We should split these parts out i.e. modularize the currently monolithic specification.
+On a high-level, we would like to see the [[Runtime and Security Model for Web Applications|http://www.w3.org/2012/sysapps/runtime/]] (partially obsoleted as of 2013-09) spec to better consider and address non-mobile use cases e.g. desktop web browsers, and web runtimes in desktop context. We believe the current spec is too focused on mobile use cases. For example, parts of the spec (e.g. Application Lifecycle and Events) address issues relevant to web browsers and regular web apps too. We should split these parts out i.e. modularize the currently monolithic specification.
 
 Relevant W3C working groups:
 
