@@ -57,68 +57,7 @@ Once you've done that, follow these steps to install crosswalk. (In this example
 
     On the device, go to the application list and locate the 'XWalkAppTemplate' icon.
 
-To package your own web app, first unpack the Crosswalk app template (inside your xwalk-android directory):
-
-    host$ tar xzvf xwalk_app_template.tar.gz
-    host$ cd xwalk_app_template
-
-This template contains utilities and dependencies for packaging an application into an APK file, so it can be installed on an Android device.
-
-<em>make_apk.py</em> is the key script for packaging a web app as an APK.
-
-Note: For this script to work, you should ensure that the <code>android</code> command from the Android SDK is on your path. It is located in <em>&lt;Android SDK location&gt;/tools/android</em>.
-
-Here is the help information for the <em>make_apk.py</em> script:
-
-```
-Usage: make_apk.py [options]
-
-Options:
-  -h, --help            show this help message and exit
-  --package=PACKAGE     The package name. Such as:
-                        --package=com.example.YourPackage
-  --name=NAME           The apk name. Such as: --name=YourApplicationName
-  --icon=ICON           The path of icon. Such as:
-                        --icon=/path/to/your/customized/icon
-  --app-url=APP_URL     The url of application. This flag allows to package
-                        website as apk. Such as: --app-
-                        url=http://www.intel.com
-  --app-root=APP_ROOT   The root path of the web app. This flag allows to
-                        package local web app as apk. Such as: --app-
-                        root=/root/path/of/the/web/app
-  --app-local-path=APP_LOCAL_PATH
-                        The reletive path of entry file based on |app_root|.
-                        This flag should work with "--app-root" together. Such
-                        as: --app-local-path=/reletive/path/of/entry/file
-  --keystore-path=KEYSTORE_PATH
-                        The path of the developer keystore, Such as:
-                        --keystore-path=/path/to/your/developer/keystore
-  --keystore-alias=KEYSTORE_ALIAS
-                        The alias name of keystore, Such as: --keystore-
-                        alias=alias_name
-  --keystore-passcode=KEYSTORE_PASSCODE
-                        The passcode of keystore, Such as: --keystore-
-                        passcode=code
-  --enable-remote-debugging
-                        Enable remote debugging.
-  -f, --fullscreen      Make application fullscreen.
-```
-
-To package a local web app: Below is an example of how to package a local web app. We assume that the files for the app are in /home/abc/dist and the main entry point HTML file is /home/abc/dist/src/index.html:
-
-    host$ python make_apk.py --package=com.abc.app --name=ABC \
-      --app-root=/home/abc/dist --app-local-path=src/index.html
-
-Package a host web app, e.g. a web page on a remote web site. Below is one example to package a host web app:
-
-    host$ python make_apk.py --package=com.example.app --name=Test1 \
-      --app-url=http://www.intel.com
-
-In both cases, the apk file is output to the same directory as the <em>make_apk.py</em> script, with a filename &lt;name&gt.apk, where &lt;name&gt; is the name you set with the <code>--name</code> flag.
-
-Install the APK on your device:
-
-    host$ adb install -r ABC.apk Test1.apk
+See the Package Your Web App section below for details of how to package a web app + Crosswalk into an Android APK file.
 
 #### On Tizen 2.1
 
@@ -130,7 +69,7 @@ Install the APK on your device:
 1. You will be able to create an xwalk icon on the home screen (to launch xwalk) later. (It is a 'work in progress'.)
 
 ### Package Your Web App  
-Given a web app written in HTML5 and Javascript with an `index.html` entry page, this binary allows you to package it into a native app installer.
+Given a web app written in HTML5 and Javascript with an `index.html` entry page, the Crosswalk tools allows you to package it into a native app installer.
 
 You can also pack a manifest.json file with your application. Reference [Crosswalk manifest](https://github.com/crosswalk-project/crosswalk/wiki/Crosswalk-manifest) to see how to write a manifest file.
 
@@ -195,6 +134,73 @@ The following options are supported:
      --publisher=<name>      The manufacturer of this application, defaults to Me
      --help                  Print this message
 ```
+
+#### For Android APK
+
+The Android APK maker is included with the xwalk-android download.
+
+To package your own web app, unpack the Crosswalk app template tarball. This is located inside the xwalk-android directory:
+
+    host$ tar xzvf xwalk_app_template.tar.gz
+    host$ cd xwalk_app_template
+
+This template contains utilities and dependencies for packaging an application into an APK file, so it can be installed on an Android device.
+
+<em>make_apk.py</em> is the key script for packaging a web app as an APK.
+
+Note: For this script to work, you should ensure that the <code>android</code> command from the Android SDK is on your path. It is located in <em>&lt;Android SDK location&gt;/tools/android</em>.
+
+Here is the help information for the <em>make_apk.py</em> script:
+
+```
+Usage: make_apk.py [options]
+
+Options:
+  -h, --help            show this help message and exit
+  --package=PACKAGE     The package name. Such as:
+                        --package=com.example.YourPackage
+  --name=NAME           The apk name. Such as: --name=YourApplicationName
+  --icon=ICON           The path of icon. Such as:
+                        --icon=/path/to/your/customized/icon
+  --app-url=APP_URL     The url of application. This flag allows to package
+                        website as apk. Such as: --app-
+                        url=http://www.intel.com
+  --app-root=APP_ROOT   The root path of the web app. This flag allows to
+                        package local web app as apk. Such as: --app-
+                        root=/root/path/of/the/web/app
+  --app-local-path=APP_LOCAL_PATH
+                        The reletive path of entry file based on |app_root|.
+                        This flag should work with "--app-root" together. Such
+                        as: --app-local-path=/reletive/path/of/entry/file
+  --keystore-path=KEYSTORE_PATH
+                        The path of the developer keystore, Such as:
+                        --keystore-path=/path/to/your/developer/keystore
+  --keystore-alias=KEYSTORE_ALIAS
+                        The alias name of keystore, Such as: --keystore-
+                        alias=alias_name
+  --keystore-passcode=KEYSTORE_PASSCODE
+                        The passcode of keystore, Such as: --keystore-
+                        passcode=code
+  --enable-remote-debugging
+                        Enable remote debugging.
+  -f, --fullscreen      Make application fullscreen.
+```
+
+To package a local web app: Below is an example of how to package a local web app. We assume that the files for the app are in /home/abc/dist and the main entry point HTML file is /home/abc/dist/src/index.html:
+
+    host$ python make_apk.py --package=com.abc.app --name=ABC \
+      --app-root=/home/abc/dist --app-local-path=src/index.html
+
+Package a host web app, e.g. a web page on a remote web site. Below is one example to package a host web app:
+
+    host$ python make_apk.py --package=com.example.app --name=Test1 \
+      --app-url=http://www.intel.com
+
+In both cases, the apk file is output to the same directory as the <em>make_apk.py</em> script, with a filename &lt;name&gt.apk, where &lt;name&gt; is the name you set with the <code>--name</code> flag.
+
+Install the APK on your device:
+
+    host$ adb install -r ABC.apk Test1.apk
 
 ##### Example Usage
 TBD
