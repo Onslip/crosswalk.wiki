@@ -18,6 +18,7 @@ The Crosswalk project is aimed at producing a portable runtime for apps written 
 * [Experimental JS APIs](wiki/Experimental-APIs)
 * [Crosswalk Extensions](wiki/Crosswalk-Extensions)
 * [Remote Debug on Android] (wiki/Remote-Debug-on-Android)
+* [Remote debugging xwalk on PR3 / Tizen-2.1] (wiki/Remote-debugging-xwalk-on-PR3---Tizen-2.1)
 
 If you any question on how to use Crosswalk you can ask on IRC. On freenode.net, we hang out on the #crosswalk channel.
 
