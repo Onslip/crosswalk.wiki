@@ -60,7 +60,7 @@ Once you've done that, follow these steps to install crosswalk. (In this example
     </pre>
     Go to the application list and locate the 'XWalkAppTemplate' icon.
 
-To p ackage web apps with Crosswalk
+To package web apps with Crosswalk
 
     <pre>
     host$ tar xzvf xwalk_app_template.tar.gz
