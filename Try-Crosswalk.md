@@ -44,7 +44,7 @@ Once you've done that, follow these steps to install crosswalk. (In this example
 
 1.  Download the binary for Android from the URL in <a href="#Get Crosswalk">Get Crosswalk</a>.
 
-1.  Install the xwalk binary on the device (here we're assuming the *xwalk-android.zip* file is the *~/Downloads* directory on a Linux machine):
+1.  Install the xwalk binary on the device (here we're assuming the *xwalk-android.zip* file is in the *~/Downloads* directory on a Linux machine):
 
     <pre>
     host$ cd ~/Downloads
