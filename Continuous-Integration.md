@@ -1,1 +1,1 @@
-Moved to legacy/Continuous-Integration
+Moved to http://github.com/otcshare/crosswalk-internal/wiki/Continuous-Integration

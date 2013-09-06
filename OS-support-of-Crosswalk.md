@@ -1,1 +1,1 @@
-Moved to legacy/OS-support-of-Crosswalk
+Moved to http://github.com/otcshare/crosswalk-internal/wiki/OS-support-of-Crosswalk

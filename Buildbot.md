@@ -1,1 +1,1 @@
-Moved to legacy/Buildbot
+Moved to http://github.com/otcshare/crosswalk-internal/wiki/Buildbot

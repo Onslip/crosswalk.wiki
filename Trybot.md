@@ -1,1 +1,1 @@
-Moved to legacy/Trybot
+Moved to http://github.com/otcshare/crosswalk-internal/wiki/Trybot
