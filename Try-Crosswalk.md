@@ -110,15 +110,24 @@ Options:
   -f, --fullscreen      Make application fullscreen.
 ```
 
-Package a local web app. Below is the example for packaging a local web app(Suppose that all files should be in /home/abc/dist and the main entry HTML file is /home/abc/dist/src/index.html):
+To package a local web app: Below is an example of how to package a local web app. We assume that the files for the app are in /home/abc/dist and the main entry point HTML file is /home/abc/dist/src/index.html:
+
     <pre>
-    host$ python make_apk.py --package=com.abc.app --name=ABC --app-root=/home/abc/dist --app-local-path=src/index.html
+    host$ python make_apk.py --package=com.abc.app --name=ABC \
+      --app-root=/home/abc/dist --app-local-path=src/index.html
     </pre>
+
 Package a host web app, e.g. a web page on a remote web site. Below is one example to package a host web app:
+
     <pre>
-    host$ python make_apk.py --package=com.example.app --name=Test1 --app-url=http://www.intel.com
+    host$ python make_apk.py --package=com.example.app --name=Test1 \
+      --app-url=http://www.intel.com
     </pre>
-Install the packaged APKs on your device and do tests:
+
+In both cases, the apk file is output to the same directory as the <em>make_apk.py</em> script, with a filename &lt;name&gt.apk, where &lt;name&gt; is the name you set with the <code>--name</code> flag.
+
+Install the APK on your device:
+
     <pre>
     host$ adb install -r ABC.apk Test1.apk
     </pre>
