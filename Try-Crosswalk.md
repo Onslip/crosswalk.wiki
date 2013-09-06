@@ -60,14 +60,18 @@ Once you've done that, follow these steps to install crosswalk. (In this example
     </pre>
     Go to the application list and locate the 'XWalkAppTemplate' icon.
 
-To package web apps with Crosswalk
+To package web apps with Crosswalk, first unpack the Crosswalk app template:
 
     <pre>
     host$ tar xzvf xwalk_app_template.tar.gz
     host$ cd xwalk_app_template
     </pre>
 
-The <em>make_apk.py</em> script enables you to package web apps as Android APKs. For this script to work, you should ensure that the <code>android</code> command from the Android SDK is on your path. It is located in <em>&lt;Android SDK location&gt;/tools/android</em>.
+This template contains utilities and dependencies for packaging an application into an APK file, so it can be installed on an Android device.
+
+<em>make_apk.py</em> is the key script for packaging a web app as an APK.
+
+Note: For this script to work, you should ensure that the <code>android</code> command from the Android SDK is on your path. It is located in <em>&lt;Android SDK location&gt;/tools/android</em>.
 
 Here is the help information for the <em>make_apk.py</em> script:
 
