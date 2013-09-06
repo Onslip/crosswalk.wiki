@@ -48,7 +48,7 @@ Once you've done that, follow these steps to install crosswalk. (In this example
 
         host$ cd ~/Downloads
         host$ unzip xwalk-android.zip
-        host$ adb shell ‘pm set-install-location 2’
+        host$ adb shell 'pm set-install-location 2'
         host$ adb install -r xwalk-android/apks/XWalkRuntimeLib.apk
 
 1.  Install the sample application and run it.
