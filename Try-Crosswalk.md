@@ -46,27 +46,21 @@ Once you've done that, follow these steps to install crosswalk. (In this example
 
 1.  Install the xwalk runtime library on the device (here we're assuming the *xwalk-android.zip* file is in the *~/Downloads* directory on a Linux machine):
 
-    <pre>
-    host$ cd ~/Downloads
-    host$ unzip xwalk-android.zip
-    host$ adb shell ‘pm set-install-location 2’
-    host$ adb install -r xwalk-android/apks/XWalkRuntimeLib.apk
-    </pre>
+        host$ cd ~/Downloads
+        host$ unzip xwalk-android.zip
+        host$ adb shell ‘pm set-install-location 2’
+        host$ adb install -r xwalk-android/apks/XWalkRuntimeLib.apk
 
 1.  Install the sample application and run it.
 
-    <pre>
-    host$ adb install -r xwalk-android/apks/XWalkAppTemplate.apk
-    </pre>
+        host$ adb install -r xwalk-android/apks/XWalkAppTemplate.apk
 
     On the device, go to the application list and locate the 'XWalkAppTemplate' icon.
 
 To package your own web app, first unpack the Crosswalk app template (inside your xwalk-android directory):
 
-    <pre>
     host$ tar xzvf xwalk_app_template.tar.gz
     host$ cd xwalk_app_template
-    </pre>
 
 This template contains utilities and dependencies for packaging an application into an APK file, so it can be installed on an Android device.
 
@@ -112,25 +106,19 @@ Options:
 
 To package a local web app: Below is an example of how to package a local web app. We assume that the files for the app are in /home/abc/dist and the main entry point HTML file is /home/abc/dist/src/index.html:
 
-    <pre>
     host$ python make_apk.py --package=com.abc.app --name=ABC \
       --app-root=/home/abc/dist --app-local-path=src/index.html
-    </pre>
 
 Package a host web app, e.g. a web page on a remote web site. Below is one example to package a host web app:
 
-    <pre>
     host$ python make_apk.py --package=com.example.app --name=Test1 \
       --app-url=http://www.intel.com
-    </pre>
 
 In both cases, the apk file is output to the same directory as the <em>make_apk.py</em> script, with a filename &lt;name&gt.apk, where &lt;name&gt; is the name you set with the <code>--name</code> flag.
 
 Install the APK on your device:
 
-    <pre>
     host$ adb install -r ABC.apk Test1.apk
-    </pre>
 
 #### On Tizen 2.1
 
